@@ -70,6 +70,7 @@ svg{display:block;max-width:100%;height:auto}
 .lev{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:16px 0}
 .lv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:17px;border-top:4px solid var(--ac)}
 .lv .v{font-size:23px;font-weight:600;margin:2px 0 6px}
+.lv .v .vu{font-size:13px;font-weight:400;color:var(--mut);white-space:nowrap}
 .lv h4{margin:0;font-size:13.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
 .lv p{margin:0;font-size:14px}
 .gate{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:12px;padding:16px;margin:12px 0}
@@ -97,9 +98,9 @@ svg{display:block;max-width:100%;height:auto}
 <div class="c">
 <p>O <strong>ROAS Global (MER)</strong> do plano — a receita total da loja dividida por toda a mídia — é <strong>3,32×</strong>, e o realizado de dezembro de 2025 a novembro de 2026 foi <strong>3,01×</strong>. É medida diferente do ROAS que o Meta reporta, que considera só a receita que a própria plataforma atribui a si (2,74× na mesma janela) e por isso não serve de meta. Os 10% de diferença não são uma premissa aplicada por fora — são <strong>consequência</strong> das alavancas abaixo. Fora delas, o plano não assume nenhum ganho de eficiência.</p>
 <div class="lev">
-<div class="lv"><h4>Verba de mídia</h4><div class="v">R$ 20.680</div><p>De R$ 2.490 para R$ 3.250 por mês em mídia de venda. Depende de decisão de orçamento.</p></div>
-<div class="lv"><h4>Ticket médio</h4><div class="v">R$ 11.580</div><p>De R$ 394,60 em 2026 (jan–nov) para R$ 430,35 no plano. O Linho já levou o ticket dos últimos 3 meses a R$ 434,73 — o plano parte abaixo disso.</p></div>
-<div class="lv"><h4>Conversão</h4><div class="v">R$ 8.622</div>
+<div class="lv"><h4>Verba de mídia</h4><div class="v">R$ 20.680 <span class="vu">de receita no ano</span></div><p>De R$ 2.490 para R$ 3.250 por mês em mídia de venda. Depende de decisão de orçamento.</p></div>
+<div class="lv"><h4>Ticket médio</h4><div class="v">R$ 11.580 <span class="vu">de receita no ano</span></div><p>De R$ 394,60 em 2026 (jan–nov) para R$ 430,35 no plano. O Linho já levou o ticket dos últimos 3 meses a R$ 434,73 — o plano parte abaixo disso.</p></div>
+<div class="lv"><h4>Conversão</h4><div class="v">R$ 8.622 <span class="vu">de receita no ano</span></div>
 <p>De 0,64% para 0,69% na visita que compra, nas duas pontas pela taxa agregada do tráfego comercial. Depende de corrigir vazamentos já mapeados.</p></div>
 </div>
 <p class="nt">As três alavancas valem R$ 40.882 somadas — R$ 605 abaixo da diferença entre R$ 139.432 e os R$ 97.945 dos últimos doze meses, que é R$ 41.487. Não tem de bater: cada uma é medida isolando aquela alavanca e mantendo as outras no plano, e elas se multiplicam em vez de se somarem. As duas pontas também não são a mesma janela: as alavancas partem do patamar de 2026 (jan–nov) e os R$ 97.945 são os 12 meses móveis de dez/2025 a nov/2026. A taxa de aprovação de pedido não entra no plano porque não temos essa informação — por isso a meta é de <strong>receita captada no site</strong>.</p>
@@ -115,7 +116,7 @@ svg{display:block;max-width:100%;height:auto}
 <div class="lv" style="border-top-color:var(--ok)"><h4>Não precisa de verba</h4><div class="v">Conversão</div><p>Mais pedido da mesma visita. Está na meta.</p></div>
 <div class="lv" style="border-top-color:var(--ok)"><h4>Não precisa de verba</h4><div class="v">Ticket / cesta</div><p>Mais receita do mesmo pedido. É a maior alavanca do plano.</p></div>
 <div class="lv" style="border-top-color:var(--ok)"><h4>Não precisa de verba</h4><div class="v">Recompra / CRM</div><p>Pedido de quem já comprou. Reduz o custo de aquisição.</p></div>
-<div class="lv" style="border-top-color:var(--warn)"><h4>Custo variável, fora da meta</h4><div class="v">Embaixadores</div><p>Distribuição pela audiência de terceiros. <strong>Frente prioritária de expansão</strong> — seção 15.</p></div>
+<div class="lv" style="border-top-color:var(--warn)"><h4>Custo variável, fora da meta</h4><div class="v">Embaixadores</div><p>Distribuição pela audiência de terceiros. <strong>Frente prioritária de expansão</strong> — seção 14.</p></div>
 </div>
 <p class="nt">Os cinco primeiros motores estão na meta de R$ 139.432. O sexto não está, e é de propósito: sem histórico de venda, qualquer número ali seria invenção. <strong>Em visita</strong>, 71% do crescimento de 2027 vem de mídia paga e 29% de orgânico. <strong>Em receita</strong>, 100% do crescimento da meta vem de mídia, ticket e conversão — o orgânico entra com R$ 0. As duas frases são verdadeiras ao mesmo tempo: o orgânico já cresce em visita e ainda não cresce em venda medida.</p>
 </div>
@@ -186,20 +187,56 @@ svg{display:block;max-width:100%;height:auto}
 </svg><p class="nt">Em verde, outubro e novembro dos dois anos. Em 2026 (jan–nov) a loja oscila entre R$ 4.285 e R$ 14.040 por mês — uma variação de 43% em torno da média de R$ 8.358 desses onze meses, com 9 a 36 pedidos mensais. O gráfico acima começa antes, em set/25, e os quatro meses de 2025 têm piso mais baixo (R$ 1.728).</p>
 </div>
 
-<h2>5. Outubro e novembro são os meses fortes — e a Black Friday não é o motivo</h2>
+<h2>5. Novembro é forte — e a Black responde por mais da metade dele</h2>
 
 <div class="c">
-<p>Só <strong>outubro</strong> está entre os dois maiores meses em receita nos dois anos medidos (2º de 4 em 2025, 1º de 11 em 2026) — é a única leitura sazonal que se repete. <strong>Novembro não repetiu</strong>: foi o maior mês de 2025 em receita e caiu para o 4º de 2026. E a Black Friday não explica nem o outubro:</p>
+<p>A leitura anterior media a Black pela <strong>sexta-feira</strong>. A Mani não faz Black em um dia: faz durante semanas. Refizemos a conta pela <strong>janela que de fato rodou</strong>, identificada pela campanha dedicada no Meta em cada ano.</p>
+<table>
+<tr><th>&nbsp;</th><th class="n">2025</th><th class="n">2026</th></tr>
+<tr><td>Campanha dedicada no ar</td><td class="n">23/11 a 01/12</td><td class="n"><strong>16/11 a 30/11</strong></td></tr>
+<tr><td>Duração da ação</td><td class="n">9 dias</td><td class="n"><strong>15 dias</strong></td></tr>
+<tr><td>Desconto no site</td><td class="n">sem registro</td><td class="n">17/11 a 30/11</td></tr>
+<tr><td>Verba só da campanha de Black</td><td class="n">R$ 401,47</td><td class="n">R$ 761,45</td></tr>
+</table>
+<p class="nt">O comparativo abaixo usa como base os <strong>mesmos dias da semana imediatamente antes da ação</strong>, com a mesma quantidade de dias — 09/11 a 17/11 em 2025 e 26/10 a 09/11 em 2026. Sem isso, estaríamos comparando sábado com terça.</p>
+</div>
+
+<div class="c">
+<h3>Como a janela da ação se comportou, por dia</h3>
+<table>
+<tr><th>&nbsp;</th><th class="n">2025 antes</th><th class="n">2025 na Black</th><th class="n">2026 antes</th><th class="n">2026 na Black</th></tr>
+<tr><td>Visitas por dia</td><td class="n">115</td><td class="n">115</td><td class="n">106</td><td class="n"><strong>164</strong></td></tr>
+<tr><td>Pedidos por dia</td><td class="n">0,67</td><td class="n"><strong>1,22</strong></td><td class="n">0,93</td><td class="n">1,00</td></tr>
+<tr><td>Receita por dia</td><td class="n">R$ 228</td><td class="n"><strong>R$ 712</strong></td><td class="n">R$ 433</td><td class="n">R$ 416</td></tr>
+<tr><td>Conversão</td><td class="n">0,58%</td><td class="n"><strong>1,06%</strong></td><td class="n">0,88%</td><td class="n">0,61%</td></tr>
+<tr><td>Ticket médio</td><td class="n">R$ 343</td><td class="n"><strong>R$ 582</strong></td><td class="n">R$ 464</td><td class="n">R$ 416</td></tr>
+<tr><td>Investimento por dia</td><td class="n">R$ 74</td><td class="n">R$ 100</td><td class="n">R$ 127</td><td class="n">R$ 133</td></tr>
+<tr><td>ROAS Global (MER) no período</td><td class="n">3,07×</td><td class="n"><strong>7,14×</strong></td><td class="n">3,42×</td><td class="n">3,14×</td></tr>
+</table>
+<p class="big" style="margin-top:14px">Em 2025, a receita por dia na janela da ação foi <strong>3,1 vezes</strong> a do período equivalente anterior. Em 2026 a janela teve <strong>54% mais visita</strong> e, ainda assim, a receita por dia <strong>não subiu</strong> — a conversão passou de 0,88% para 0,61% e o ticket recuou 10%.</p>
+<p class="nt">Estas são <strong>comparações descritivas entre janelas</strong>, não estimativas do efeito causal da Black: a janela difere da base também em oferta, verba, criativo e mix, e esses fatores não foram separados.</p>
+<p class="nt">O ROAS Global (MER) aqui é da própria janela: receita da loja no período dividida pela mídia do período (Meta + Google). Não é o ROAS Meta, nem o ROAS Global (MER) do ano inteiro.</p>
+</div>
+
+<div class="c">
+<h3>Quanto de novembro é a Black</h3>
 <table>
 <tr><th>&nbsp;</th><th class="n">novembro 2025</th><th class="n">novembro 2026</th></tr>
-<tr><td>Investimento em mídia</td><td class="n">R$ 2.519,70</td><td class="n"><strong>R$ 3.924,29</strong></td></tr>
-<tr><td>Receita</td><td class="n">R$ 11.861,91</td><td class="n"><strong>R$ 11.202,68</strong></td></tr>
-<tr><td>ROAS Global (MER)</td><td class="n">4,71×</td><td class="n"><strong>2,85×</strong></td></tr>
-<tr><td>Sessões na sexta da Black Friday</td><td class="n">68</td><td class="n">156</td></tr>
-<tr><td>Pedidos na sexta da Black Friday</td><td class="n"><strong>0</strong></td><td class="n"><strong>1</strong></td></tr>
+<tr><td>Receita do mês</td><td class="n">R$ 11.861,91</td><td class="n">R$ 11.202,68</td></tr>
+<tr><td>Dias de ação dentro do mês</td><td class="n">8 de 30</td><td class="n">15 de 30</td></tr>
+<tr><td><strong>Receita que veio da janela da ação</strong></td><td class="n"><strong>54,0%</strong></td><td class="n"><strong>55,7%</strong></td></tr>
+<tr><td>Pedidos que vieram da janela</td><td class="n">11 de 23 (47,8%)</td><td class="n">15 de 27 (55,6%)</td></tr>
+<tr><td>Receita por dia <strong>fora</strong> da ação</td><td class="n">R$ 248</td><td class="n">R$ 331</td></tr>
+<tr><td>O mesmo, contra a mediana de receita por dia dos 14 meses fechados de set/2025 a nov/2026 (R$ 273/dia)</td><td class="n"><strong>−9%</strong></td><td class="n"><strong>+21%</strong></td></tr>
 </table>
-<p class="big" style="margin-top:14px">Novembro de 2026 recebeu <strong>56% mais mídia</strong> que 2025 e entregou <strong>5,6% menos receita</strong>.</p>
-<p class="nt">Nos dois anos, a sexta-feira da Black Friday ficou <strong>abaixo da média de visitas da própria semana</strong>. Por isso novembro de 2027 é forte no plano — mas sem peso extraordinário pela data.</p>
+<p class="big" style="margin-top:14px">Tirando a janela da ação, novembro de 2025 fica <strong>abaixo</strong> da mediana de receita por dia dos 14 meses fechados e novembro de 2026 fica <strong>21% acima</strong> — longe do degrau que o mês inteiro sugere.</p>
+</div>
+
+<div class="c">
+<h3>A conclusão, com o limite do que dá para afirmar</h3>
+<p class="big">Novembro aparece como mês forte na amostra disponível, mas <strong>parte relevante do resultado ocorre durante a ação de Black</strong> — 54,0% da receita em 2025 e 55,7% em 2026. Com o histórico atual <strong>não é correto separar completamente sazonalidade natural e efeito promocional</strong>.</p>
+<p>O que isso muda no plano de 2027: novembro continua entre os meses fortes, mas o resultado do mês é tratado como <strong>resultado de ação</strong>, não como sazonalidade que chega sozinha. A Black de 2027 é planejada como janela de semanas, com verba e oferta definidas antes — e não como um dia.</p>
+<p class="nt">Dois anos de Black, com janelas de duração diferente (9 e 15 dias) e ofertas diferentes, não permitem isolar o efeito da data do efeito da oferta, da verba e do mix. O que está medido é a associação dentro de cada janela. A sexta-feira, isolada, não responde essa pergunta: em 2025 ela teve <strong>zero pedido</strong>, e em 2026 trouxe 1 pedido e 10% da receita da janela — era o dia mais fraco da ação, não o seu resumo.</p>
 </div>
 
 <h2>6. O limite da Mani não é trazer visita — é converter</h2>
@@ -225,7 +262,7 @@ svg{display:block;max-width:100%;height:auto}
 <p class="nt">A média de visitas desses quatro meses foi <strong>3.450</strong>, acima dos 3.229 dos demais. Levando <strong>só esses quatro meses</strong> a 0,65%, com o ticket que cada um praticou, 2026 teria somado <strong>R$ 14.810 a mais — sem verba nova</strong>.</p>
 </div>
 
-<h2>7. O Linho assumiu o lugar da Camiseta Classic</h2>
+<h2>7. O Linho assumiu o lugar da Camiseta Classic — e a condição virou permanente</h2>
 
 <div class="c">
 <table>
@@ -235,28 +272,17 @@ svg{display:block;max-width:100%;height:auto}
 <tr><td>Linho (ML + MC + Bermuda) — unidades</td><td class="n">7</td><td class="n">28</td></tr>
 </table>
 <p>A relação entre preço da Classic e volume <strong>não é estável</strong>: com preço praticamente igual — R$ 109,23 em agosto e R$ 108,36 em setembro — o volume foi de <strong>45 para 10 unidades</strong>.</p>
-<p class="nt">A leitura de setembro atribuiu a diferença entre as duas rodadas da ação da Classic <strong>predominantemente ao tráfego</strong>, e registrou que isso é uma decomposição descritiva, não causa comprovada. Já a ação das Camisas de Linho, em outubro, é a única de 2026 com <strong>associação clara com aumento de receita</strong> — e outubro foi o maior mês do ano. O efeito da ação não foi isolado de mídia, criativo e mix.</p>
-</div>
-
-<h2>8. O plano de 2026 pedia R$ 250 mil e a loja fez R$ 92 mil em onze meses</h2>
-
-<div class="c">
+<p class="big" style="margin-top:14px">A condição das Camisas de Linho <strong>não é promoção</strong>: é o preço de catálogo de 2027.</p>
 <table>
-<tr><th>&nbsp;</th><th class="n">Planejado jan–nov</th><th class="n">Realizado jan–nov</th><th class="n">%</th></tr>
-<tr><td>Receita</td><td class="n">R$ 217.870</td><td class="n">R$ 91.943</td><td class="n"><strong>42,2%</strong></td></tr>
-<tr><td>Visitas</td><td class="n">60.186</td><td class="n">36.401</td><td class="n">60,5%</td></tr>
-<tr><td>Investimento em mídia</td><td class="n">R$ 40.600</td><td class="n">R$ 30.156</td><td class="n">74,3%</td></tr>
+<tr><th>Produto</th><th class="n">preço anterior</th><th class="n">condição permanente</th></tr>
+<tr><td>Camisa Puro Linho Manga Longa</td><td class="n">R$ 499</td><td class="n"><strong>R$ 399</strong></td></tr>
+<tr><td>Camisa Puro Linho Manga Curta</td><td class="n">R$ 399</td><td class="n"><strong>R$ 349</strong></td></tr>
 </table>
-<p>Onde ele errou:</p>
-<ol class="a">
-<li><p class="ti">Previu mais que o dobro do tráfego que a operação entregou</p><p class="de">60.186 visitas planejadas contra 36.401 reais.</p></li>
-<li><p class="ti">Desenhou uma curva de conversão que nunca aconteceu</p><p class="de">De 0,60% a 1,20% ao longo do ano. O realizado agregado foi 0,64%.</p></li>
-<li><p class="ti">Tratou a recompra como zero</p><p class="de">O plano usava 0% de retenção em todos os meses. Na prática, 15,9% dos pedidos vieram de quem já tinha comprado.</p></li>
-</ol>
-<p class="big" style="margin-top:14px">O plano de 2026 começou pela receita desejada. <strong>O de 2027 começa pela operação</strong> — e é por isso que a meta é menor e tem como ser perseguida.</p>
+<p>Por isso ela não aparece no calendário como ação a repetir: já está <strong>dentro do plano base</strong>, na linha de ticket e no mix de produto de todos os doze meses. A campanha dedicada a essa condição está no ar <strong>desde 8 de outubro de 2026, sem interrupção</strong> — 54 dias até o fim de novembro. É o que dá lastro à decisão, não uma projeção.</p>
+<p class="nt">A leitura de setembro atribuiu a diferença entre as duas rodadas da ação da Classic <strong>predominantemente ao tráfego</strong>, e registrou que isso é uma decomposição descritiva, não causa comprovada. A condição do Linho tem <strong>associação clara com aumento de receita</strong> desde outubro, mas o efeito não foi isolado de mídia, criativo e mix — e o <strong>pico do primeiro mês não é projetado para se repetir todo mês</strong>. O plano usa o patamar de ticket que a condição sustentou, não o melhor mês dela.</p>
 </div>
 
-<h2>9. As premissas de 2027, uma a uma</h2>
+<h2>8. As premissas de 2027, uma a uma</h2>
 
 <div class="c">
 <table>
@@ -273,7 +299,7 @@ svg{display:block;max-width:100%;height:auto}
 <p class="nt"><strong>O que ficou de fora da meta, de propósito:</strong> pico de Black Friday, <strong>receita</strong> vinda do blog, receita do programa de embaixadores, Google Ads como canal de venda, e conversão acima de 0,80% — patamar superado em três dos quinze meses medidos: jan/26 (1,13%), fev/26 (0,96%) e out/26 (0,80%). Se qualquer um deles acontecer, o resultado fica acima do plano.</p>
 </div>
 
-<h2>10. O blog já começou a trazer gente</h2>
+<h2>9. O blog já começou a trazer gente — é o motor que reduz a dependência de mídia paga</h2>
 
 <div class="c">
 <p class="big">A busca orgânica saiu de <strong>104 visitas por mês</strong> — a média dos dez meses anteriores, de janeiro a outubro — para <strong>384 em novembro</strong>. Quase metade (179) entrou por página de blog.</p>
@@ -311,12 +337,18 @@ svg{display:block;max-width:100%;height:auto}
 </div>
 </div>
 
+<div class="c">
+<p class="big">O que estamos construindo em 2027 é um <strong>motor orgânico</strong> que, se continuar ganhando tráfego e depois provar conversão, <strong>reduz progressivamente a dependência de mídia paga</strong>.</p>
+<p>Essa redução ainda <strong>não</strong> entra na meta: hoje o conteúdo acrescenta visita e a receita medida dele é <strong>R$ 0</strong>. Mas é a diferença entre crescer comprando tráfego todo mês e crescer sobre um ativo que fica. Cada visita que o blog traz de graça é uma visita que não precisa ser comprada — e é por isso que esta frente é a 2ª prioridade quando o plano for superado, mesmo valendo zero na meta de hoje.</p>
+<p class="nt">Tratar o blog como driver real não é dizer que ele já fatura: é parar de tratá-lo como hipótese futura quando ele já está em execução e já traz gente. O plano concede a ele o tamanho que os dados sustentam, e nenhum pedido.</p>
+</div>
+
 <div class="gate">
 <p class="ti" style="font-weight:600;margin:0 0 4px">O que falta para medir SEO de verdade</p>
 <p class="de" style="font-size:14px;color:var(--mut);margin:0">Hoje vemos visita e pedido por página. Não vemos termo de busca, posição nem taxa de clique, porque o Google Search Console da loja não está conectado ao nosso painel. É rápido de resolver e muda a qualidade da decisão de conteúdo.</p>
 </div>
 
-<h2>11. A meta mês a mês</h2>
+<h2>10. A meta mês a mês</h2>
 
 <div class="c">
 <svg viewBox="0 0 900 300" role="img" aria-label="grafico de barras">
@@ -376,7 +408,7 @@ svg{display:block;max-width:100%;height:auto}
 <p class="nt">A meta anual não foi dividida por doze. Outubro e novembro carregam 20,56% do ano; janeiro e fevereiro, 13,86%. Os pesos exibidos estão arredondados em duas casas e por isso somam 100,01%; a soma exata é 100%. Além da mídia de venda, há R$ 250 por mês de impulsionamento de perfil — R$ 42.000 no total do ano. A coluna de <strong>visitas</strong> já inclui as visitas do blog (2.864 no ano), mas a coluna de <strong>conversão</strong> é a da visita que compra: o blog entra somando visita e <strong>nenhum pedido</strong>, porque é o que ele mediu até agora. A linha <strong>Ano</strong> traz a conversão comercial <strong>agregada</strong> — 324 pedidos ÷ 47.197 visitas comerciais = 0,69% —; a média das doze taxas mensais é 0,70%, e contando todas as visitas, inclusive o blog, a conversão do ano é 0,65%. As três são a mesma venda sobre bases diferentes.</p>
 </div>
 
-<h2>12. 2026 contra 2027, mês a mês</h2>
+<h2>11. 2026 contra 2027, mês a mês</h2>
 
 <div class="c">
 <svg viewBox="0 0 900 320" role="img" aria-label="2026 contra 2027 por mes">
@@ -440,7 +472,7 @@ svg{display:block;max-width:100%;height:auto}
 <p class="nt">Os 8 meses de alta dificuldade — mais de 30% acima do melhor resultado já feito naquele mês — somam <strong>67,7% da meta</strong>. Quatro deles, abril, maio, julho e setembro, são exatamente os que desabaram em 2026 sem explicação sazonal, e sozinhos valem 32,3% da meta. <strong>Essa é a aposta central do plano</strong>, e ela precisa ser validada com vocês: foram meses ruins de execução, ou há algo sazonal que a gente ainda não enxergou?</p>
 </div>
 
-<h2>13. O que acontece se algo não sair como planejado</h2>
+<h2>12. Se ficarmos abaixo do plano</h2>
 
 <div class="c">
 <table>
@@ -458,9 +490,20 @@ svg{display:block;max-width:100%;height:auto}
 </table>
 <p>O plano é mais sensível a <strong>verba</strong>, <strong>ticket</strong> e <strong>conversão</strong> do que a qualquer outra coisa. No pior cenário combinado — conversão 10% abaixo e verba parada — a receita fica em <strong>R$ 106.698</strong>: ainda acima dos R$ 97.945 dos últimos doze meses, mas praticamente sem crescimento.</p>
 <p class="nt">A última linha é a mais honesta da tabela: se o ganho do blog <strong>não</strong> se sustentar, a meta não muda nada. É porque o blog entra no plano somando visita e nenhum pedido. Ele não sustenta a meta — <strong>ele constrói o ativo e o potencial de 2028</strong>.</p>
+<h3 style="margin-top:18px">A regra, abaixo do plano</h3>
+<p class="big">Abaixo da meta, <strong>não se corta verba nem se baixa a meta por reflexo</strong>: identifica-se qual dos nove drivers saiu da faixa e corrige-se esse driver.</p>
+<table>
+<tr><th>O que saiu da faixa</th><th>O que se corrige — nessa ordem</th></tr>
+<tr><td>Conversão abaixo da premissa</td><td>página de produto, grade e frete antes de comprar mais visita</td></tr>
+<tr><td>Ticket abaixo da premissa</td><td>mix e cesta — o Linho sustenta o patamar, o resto é combinação de peças</td></tr>
+<tr><td>Custo por visita acima da premissa</td><td>criativo e segmentação, não aumento de verba</td></tr>
+<tr><td>Recompra abaixo da premissa</td><td>é o único que depende de ferramenta que ainda não existe</td></tr>
+<tr><td>Visita paga abaixo da premissa</td><td>aí sim é verba — e é a decisão de vocês</td></tr>
+</table>
+<p class="nt">Esta tabela é o espelho da seção 15. Abaixo do plano, corrige-se o driver responsável; acima do plano, abrem-se alavancas novas. As duas pontas usam a <strong>mesma revisão mensal</strong>, não dois processos diferentes.</p>
 </div>
 
-<h2>14. O calendário comercial</h2>
+<h2>13. O calendário comercial</h2>
 
 <div class="c">
 <table>
@@ -469,14 +512,14 @@ svg{display:block;max-width:100%;height:auto}
 <tr><td>Abril</td><td>Recuperação</td><td>Linho ML + cesta</td><td>3º pior mês de 2026 em conversão (0,39%), sem explicação sazonal</td></tr>
 <tr><td>Junho</td><td>Dia dos Namorados</td><td>Camisa + kit</td><td>3º melhor mês de 2026 em receita (R$ 11.360,64), sem ação registrada</td></tr>
 <tr><td>Agosto</td><td>Dia dos Pais</td><td>Classic, Polo, kit</td><td>mês sólido e data de presente favorece cesta</td></tr>
-<tr><td><strong>Outubro</strong></td><td><strong>Repetir a ação de Linho</strong></td><td>Linho ML e MC</td><td>única ação de 2026 com associação observada em receita; maior mês em receita dos 15 medidos</td></tr>
-<tr><td>Novembro</td><td>Black, formato revisto</td><td>Linho, Bermuda</td><td>manter presença, sem apostar peso extra</td></tr>
+<tr><td><strong>Outubro</strong></td><td><strong>Alta da coleção de Linho</strong></td><td>Linho ML e MC</td><td>a condição de Linho já é permanente desde 8/10/2026 — aqui o reforço é de mídia e conteúdo, não de preço; maior mês em receita dos 15 medidos</td></tr>
+<tr><td><strong>Novembro</strong></td><td><strong>Black em janela de semanas</strong></td><td>Linho, Bermuda, Polo</td><td>a ação respondeu por 54,0% da receita de nov/25 e 55,7% da de nov/26 — é o mês mais dependente de ação do ano, e precisa de verba e oferta definidas antes</td></tr>
 <tr><td>Dezembro</td><td>Natal</td><td>kits, Polo</td><td>dez/25 ficou em R$ 6.002,05, o 2º pior em receita dos 4 meses de 2025 medidos</td></tr>
 </table>
-<p class="nt">Carnaval e Dia das Mães <strong>ficaram de fora</strong>: os únicos meses medidos correspondentes foram, respectivamente, o de menor tráfego da série (fev/26, 1.978 sessões) e o de tráfego recorde com o 3º pior nível de conversão dos quinze meses (mai/26, 4.528 sessões e 0,33%). Os cinco meses sem ação nomeada somam 39,2% do ano e ficam com operação de base. <strong>Nenhuma ação foi inventada para preencher calendário.</strong></p>
+<p class="nt">A condição de preço das Camisas de Linho <strong>não consta deste calendário porque não é ação</strong>: é condição comercial permanente, já embutida no plano base. Carnaval e Dia das Mães <strong>ficaram de fora</strong>: os únicos meses medidos correspondentes foram, respectivamente, o de menor tráfego da série (fev/26, 1.978 sessões) e o de tráfego recorde com o 3º pior nível de conversão dos quinze meses (mai/26, 4.528 sessões e 0,33%). Os cinco meses sem ação nomeada somam 39,2% do ano e ficam com operação de base. <strong>Nenhuma ação foi inventada para preencher calendário.</strong></p>
 </div>
 
-<h2>15. Programa de Embaixadores Mani</h2>
+<h2>14. Programa de Embaixadores Mani</h2>
 
 <div class="c">
 <p class="big">Uma frente só, não duas. O embaixador divulga para a própria audiência, produz conteúdo para a marca e é remunerado pela venda que gera.</p>
@@ -486,7 +529,7 @@ svg{display:block;max-width:100%;height:auto}
 
 <div class="quad">
 <div class="q e"><h4>Por que é prioritária</h4>
-<p>É a única frente que cria venda <strong>fora da dependência do Meta</strong>.</p>
+<p>É a única frente de expansão que junta <strong>distribuição fora do Meta</strong> e <strong>remuneração variável sobre a venda gerada</strong>. O Google Ads também fica fora do Meta, mas é um teste pago à parte; o SEO ainda não tem receita medida.</p>
 <p>O custo é variável: paga-se sobre a venda, não antes dela.</p>
 <p>Cria distribuição pela audiência de outras pessoas, aumenta a produção de conteúdo e identifica quem gera <strong>venda recorrente</strong>.</p>
 <p class="nt">O método de seleção, a ficha do creator, o teste de validação e o critério de escalar <strong>já estão desenhados</strong> desde setembro de 2026. Não começa do zero.</p>
@@ -508,9 +551,10 @@ svg{display:block;max-width:100%;height:auto}
 </ol>
 </div>
 
-<h2>16. Se superarmos o plano</h2>
+<h2>15. Se superarmos o plano</h2>
 
 <div class="c">
+<p class="big">Acima da meta, a resposta <strong>não</strong> é aumentar o Meta Ads. É abrir alavanca que não dependa de comprar mais tráfego — e o Meta só entra quando as sete primeiras já estiverem rodando.</p>
 <p>Nada aqui está na meta. A meta oficial continua <strong>R$ 139.432</strong>. Esta é a ordem de prioridade do que pode somar por cima em 2027.</p>
 <table>
 <tr><th>&nbsp;</th><th>Frente</th><th>Quanto pode valer</th><th>O que precisa existir primeiro</th></tr>
@@ -519,9 +563,20 @@ svg{display:block;max-width:100%;height:auto}
 <tr><td class="n">3</td><td>CRM e recompra</td><td>reduz o custo de aquisição; pela conta do plano, não levanta a meta</td><td>ferramenta de e-mail ou CRM — hoje não existe nenhuma</td></tr>
 <tr><td class="n">4</td><td>Conversão (CRO)</td><td>cada 0,05 ponto vale cerca de <strong>R$ 10.744</strong> no ano</td><td>nada — é execução</td></tr>
 <tr><td class="n">5</td><td>Ticket e cesta</td><td>cada 2% de ticket vale cerca de <strong>R$ 2.789</strong> no ano</td><td>nada — é execução</td></tr>
-<tr><td class="n">6</td><td>Google Ads, só como teste</td><td><strong>zero na meta</strong> — o teste compra aprendizado</td><td>R$ 3.000 autorizados, fora da meta</td></tr>
+<tr><td class="n">6</td><td>Criativos novos e UGC</td><td>melhora o custo por visita sem verba nova — <strong>10% melhor vale +R$ 11.186</strong> no ano (mais do que os R$ 8.622 que 10% pior custaria)</td><td>nada — o conteúdo dos embaixadores já alimenta esta frente</td></tr>
 <tr><td class="n">7</td><td>Ampliar a mídia no Meta</td><td>depende do teto de verba</td><td>observar antes capacidade de escala, custo por pedido, retorno, saturação, estoque e operação</td></tr>
+<tr><td class="n">8</td><td>Google Ads, só como teste controlado</td><td><strong>zero na meta</strong> — o teste compra aprendizado</td><td>R$ 3.000 autorizados, fora da meta</td></tr>
 </table>
+<h3 style="margin-top:18px">Quando o upside é ativado</h3>
+<p>Para não confundir um mês bom com crescimento real, o gatilho é medido por <strong>trimestre</strong> e sai da dispersão da própria operação: a receita mensal de 2026 oscilou com desvio-padrão de <strong>R$ 3.554</strong>, o que dá <strong>R$ 6.155</strong> de oscilação esperada em três meses somados. Só acima disso a sobra deixa de ser explicável pelo vaivém normal do negócio.</p>
+<table>
+<tr><th>Trimestre</th><th class="n">plano</th><th class="n">gatilho do upside</th><th class="n">folga exigida</th></tr>
+<tr><td>1º trimestre</td><td class="n">R$ 29.472</td><td class="n"><strong>R$ 35.627</strong></td><td class="n">+20,9%</td></tr>
+<tr><td>2º trimestre</td><td class="n">R$ 32.356</td><td class="n"><strong>R$ 38.511</strong></td><td class="n">+19,0%</td></tr>
+<tr><td>3º trimestre</td><td class="n">R$ 35.858</td><td class="n"><strong>R$ 42.013</strong></td><td class="n">+17,2%</td></tr>
+<tr><td>4º trimestre</td><td class="n">R$ 41.746</td><td class="n"><strong>R$ 47.901</strong></td><td class="n">+14,7%</td></tr>
+</table>
+<p class="nt">Fechado um trimestre acima do gatilho, abre-se a frente 1 da lista — e só se desce na ordem quando a anterior já estiver no ar. O número não foi escolhido: é a oscilação medida da própria receita mensal de 2026, projetada para três meses. A soma dos quatro trimestres é exatamente a meta de R$ 139.432.</p>
 </div>
 
 <div class="gate">
@@ -538,7 +593,7 @@ svg{display:block;max-width:100%;height:auto}
 <p class="nt">Se não sustentar, encerramos sem insistir. O histórico de oito meses zerados mostra o custo de não cortar na hora.</p>
 </div>
 
-<h2>17. O maior risco não está na meta — está na estrutura</h2>
+<h2>16. O maior risco não está na meta — está na estrutura</h2>
 
 <div class="c">
 <ol class="a">
@@ -550,19 +605,21 @@ svg{display:block;max-width:100%;height:auto}
 </ol>
 </div>
 
-<h2>18. Cinco perguntas que precisamos que vocês respondam</h2>
+<h2>17. Condições para execução</h2>
 
 <div class="gate">
-<ol class="a">
-<li><p class="ti">Qual o teto de verba de mídia para 2027?</p><p class="de">O plano assume R$ 42.000 no ano: R$ 39.000 de mídia de venda e R$ 3.000 de impulsionamento de perfil. Com a verba de venda parada no patamar de hoje, a meta cai para R$ 118.752. Há ainda R$ 3.000 fora da meta, se vocês autorizarem o teste de Google Ads.</p></li>
-<li><p class="ti">Qual a taxa de aprovação dos pedidos?</p><p class="de">Hoje medimos a receita que entra no site. Sem a taxa de aprovação, não dá para projetar a receita que de fato é faturada.</p></li>
-<li><p class="ti">Qual o custo das peças?</p><p class="de">É o que falta para transformar este plano de receita em plano de resultado — e para definir que comissão cabe no programa de embaixadores.</p></li>
-<li><p class="ti">Há limite de estoque ou produção?</p><p class="de">324 pedidos no ano, 27 por mês. Isso cabe?</p></li>
-<li><p class="ti">Existe uma meta estratégica da empresa para 2027?</p><p class="de">Se for muito acima de R$ 139.432, a diferença precisa vir de uma alavanca nova — não de uma premissa mais otimista.</p></li>
-</ol>
+<p>O plano roda com o que já está medido. Estes quatro pontos <strong>não bloqueiam a execução</strong>, mas definem até onde ela vai — e três deles são decisão da Mani, não análise nossa.</p>
+<table>
+<tr><th>Condição</th><th>O que ela determina no plano</th></tr>
+<tr><td><strong>Teto de verba de mídia</strong></td><td>o plano assume R$ 42.000 no ano — R$ 39.000 de mídia de venda e R$ 3.000 de impulsionamento de perfil. Com a verba de venda parada no patamar de hoje, a meta é R$ 118.752 em vez de R$ 139.432.</td></tr>
+<tr><td><strong>Custo das peças</strong></td><td>é o que converte este plano de receita em plano de resultado, e o que fixa a comissão do programa de embaixadores. Até existir, a comissão fica em aberto por decisão, não por omissão.</td></tr>
+<tr><td><strong>Taxa de aprovação de pedido</strong></td><td>a meta é de receita captada no site. A receita faturada depende dessa taxa, que ainda não medimos.</td></tr>
+<tr><td><strong>Capacidade de estoque e produção</strong></td><td>o plano pede 324 pedidos no ano, 27 por mês — contra 21 por mês hoje. É o limite físico da operação, não do marketing.</td></tr>
+</table>
+<p class="nt">Nenhuma delas muda a meta recomendada. A primeira define o teto; as outras três definem o que conseguimos <strong>medir</strong> do resultado, e a segunda destrava o programa de embaixadores.</p>
 </div>
 
-<h2>19. Como vamos acompanhar o ano</h2>
+<h2>18. Como vamos acompanhar o ano</h2>
 
 <div class="c">
 <p>Junto com este plano vai uma planilha com a <strong>meta mensal congelada</strong>. Ela não é reescrita durante o ano.</p>
