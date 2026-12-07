@@ -22,14 +22,11 @@ body{margin:0;background:var(--papel-2);color:var(--tinta);
 section{padding:40px 44px;border-bottom:1px solid var(--linha)}
 section:last-child{border-bottom:none}
 h1,h2,h3,h4{margin:0;line-height:1.25;letter-spacing:-.01em}
-h2{font-size:26px;margin-bottom:6px}
+h2{font-size:26px;margin-bottom:6px;letter-spacing:-.01em}
 h3{font-size:16px;margin-bottom:10px}
 p{margin:0 0 14px}
-.secao-num{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;
- text-transform:uppercase;color:var(--acento);margin-bottom:10px}
 .sub{color:var(--tinta-2);font-size:15px;margin-bottom:26px;max-width:72ch}
 strong{font-weight:650}
-.en{font-variant-numeric:tabular-nums}
 
 /* capa */
 .capa{background:var(--acento);color:#fff;padding:56px 44px}
@@ -67,24 +64,6 @@ strong{font-weight:650}
 .tom-ruim{border-top-color:var(--ruim)} .tom-ruim .delta{color:var(--ruim)}
 .tom-atencao{border-top-color:var(--atencao)} .tom-atencao .delta{color:var(--atencao)}
 .tom-neutro{border-top-color:var(--neutro)} .tom-neutro .delta{color:var(--neutro)}
-
-/* fluxo do faturamento */
-.fluxos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:22px}
-.fluxo{border:1px solid var(--linha);border-radius:10px;padding:20px;min-width:0}
-.fluxo.ano-atual{border-color:var(--bom);background:var(--bom-claro)}
-.fluxo.ano-ant{background:var(--papel-2)}
-.fluxo h3{font-size:14px;margin-bottom:16px;color:var(--tinta)}
-.etapa{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0}
-.etapa+.etapa{border-top:1px dashed var(--linha)}
-.etapa .e-rot{font-size:13.5px;color:var(--tinta-2)}
-.etapa .e-val{font-size:16px;font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
-.etapa.perda .e-val{color:var(--ruim)}
-.etapa.final{margin-top:4px;padding-top:12px;border-top:2px solid var(--tinta)}
-.etapa.final .e-val{font-size:20px}
-.selo{display:inline-block;margin-top:14px;padding:7px 12px;border-radius:999px;
- font-size:13px;font-weight:650}
-.selo-bom{background:#fff;color:var(--bom);border:1px solid var(--bom)}
-.selo-ruim{background:#fff;color:var(--ruim);border:1px solid var(--ruim)}
 
 /* barras */
 /* o GRID vive no grupo, nao na linha: com um grid por linha, a coluna do valor tinha
@@ -139,6 +118,7 @@ td.nd{color:var(--tinta-3);font-style:italic}
 .achado .marca{flex:0 0 auto;width:4px;border-radius:2px;background:var(--neutro)}
 .achado.bom .marca{background:var(--bom)} .achado.ruim .marca{background:var(--ruim)}
 .achado.atencao .marca{background:var(--atencao)}
+.achado.neutro .marca{background:var(--neutro)}
 .achado .corpo{min-width:0}
 .achado h4{font-size:15px;margin-bottom:5px}
 .achado p{margin:0;font-size:14px;color:var(--tinta-2)}
@@ -164,7 +144,6 @@ td.nd{color:var(--tinta-3);font-style:italic}
 
 @media (max-width:860px){
  .cards{grid-template-columns:repeat(2,1fr)}
- .fluxos{grid-template-columns:1fr}
 }
 @media (max-width:620px){
  body{font-size:15px}
@@ -194,9 +173,9 @@ td.nd{color:var(--tinta-3);font-style:italic}
 <div><span>Período</span>1 a 30 de novembro de 2026</div>
 <div><span>Comparação</span>1 a 30 de novembro de 2025</div>
 </div>
-</header><section><span class="secao-num">02</span><h2>O essencial em quatro frases</h2>
+</header><section><h2>O essencial em quatro frases</h2>
 <p class="sub">Se você só puder ler uma parte deste relatório, leia esta.</p>
-<div class="mensagens"><div class="msg"><span class="num">1</span><p>A loja <strong>captou 1.351 pedidos</strong> em novembro de 2026, 58,2% a mais que em novembro de 2025. São 497 pedidos a mais, com as visitas ao site <strong>16,1% a menos</strong>. Captar mais pedidos com menos gente no site é o fato central do mês.</p></div><div class="msg"><span class="num">2</span><p>Isso aconteceu porque a <strong>taxa de conversão</strong> subiu de 0,92% para <strong>1,73%</strong>. Em novembro de 2025, a cada mil visitas a loja captava cerca de 9 pedidos; em novembro de 2026, cerca de 17. Parte desse salto vem de desempenho e parte vem da mudança no tipo de tráfego, e a §5 separa as duas leituras.</p></div><div class="msg"><span class="num">3</span><p>A <strong>receita captada</strong> chegou a <strong>R$ 279.098,40</strong>, +29,3% acima de novembro de 2025. Ela cresceu menos que os pedidos porque o <strong>ticket médio caiu 18,3%</strong>, de R$ 252,79 para R$ 206,59. Em reais, a conversão somou e o tráfego e o ticket subtraíram, e a §6 mostra a conta.</p></div><div class="msg"><span class="num">4</span><p>Uma ressalva importante antes de seguir. Este relatório compara <strong>o que a loja captou em pedidos</strong>, não o que a plataforma registrou como faturado. A loja trocou de plataforma em agosto de 2026, e a plataforma atual não mostra os cancelamentos da mesma forma que a anterior. Por isso receita faturada, cancelamento e taxa de aprovação não são comparados entre os dois anos neste relatório. A §4 diz o que continua comparável.</p></div></div></section><section><span class="secao-num">03</span><h2>O placar do mês</h2>
+<div class="mensagens"><div class="msg"><span class="num">1</span><p>A loja <strong>captou 1.351 pedidos</strong> em novembro de 2026, 58,2% a mais que em novembro de 2025 (497 pedidos a mais), e a <strong>receita captada</strong> chegou a <strong>R$ 279.098,40</strong>, +29,3%. Ela cresceu menos que os pedidos porque o <strong>ticket médio caiu 18,3%</strong>, de R$ 252,79 para R$ 206,59: o crescimento de pedidos compensou o ticket menor.</p></div><div class="msg"><span class="num">2</span><p>A <strong>taxa de conversão</strong> subiu de 0,92% para <strong>1,73%</strong>: em novembro de 2025, a cada mil visitas a loja captava cerca de 9 pedidos; em novembro de 2026, cerca de 17. Uma parte da diferença é explicada pela mudança na composição do tráfego, e a seção de tráfego e conversão mostra que, mesmo descontando o canal que não aparece em 2026, o avanço se mantém.</p></div><div class="msg"><span class="num">3</span><p>As <strong>visitas ao site caíram 16,1%</strong>, de 93.134 para 78.107, e essa queda não se lê como perda de audiência comparável: 37,4% das visitas de novembro de 2025 vieram de anúncios no TikTok, que quase não registrou compra no Google Analytics. Esse canal não aparece nos dados de novembro de 2026.</p></div><div class="msg"><span class="num">4</span><p>Uma ressalva importante antes de seguir. Este relatório compara <strong>o que a loja captou em pedidos</strong>, não o que a plataforma registrou como faturado. A loja trocou de plataforma em agosto de 2026, e a plataforma atual não mostra os cancelamentos da mesma forma que a anterior. Por isso receita faturada, cancelamento e taxa de aprovação não são comparados entre os dois anos neste relatório. A seção “O que ainda pode ser comparado com segurança” diz o que continua comparável.</p></div></div></section><section><h2>O placar do mês</h2>
 <p class="sub">Oito indicadores, lado a lado. Dois deles pioraram, e estão marcados como tais.</p>
 <div class="cards"><article class="card tom-bom">
 <h3>Receita captada</h3>
@@ -215,7 +194,7 @@ td.nd{color:var(--tinta-3);font-style:italic}
 <div class="par"><span class="rot">nov/2025</span><span class="val-ant">0,92%</span></div>
 <div class="par destaque"><span class="rot">nov/2026</span><span class="val-atual">1,73%</span></div>
 <p class="delta">+0,81 p.p.</p>
-<p class="leitura">De cada mil visitas, cerca de 17 geraram pedido. A §5 mostra quanto disso é composição de tráfego.</p>
+<p class="leitura">De cada mil visitas, cerca de 17 geraram pedido. A seção de tráfego e conversão mostra quanto disso é composição de tráfego.</p>
 </article><article class="card tom-ruim">
 <h3>Ticket médio</h3>
 <div class="par"><span class="rot">nov/2025</span><span class="val-ant">R$ 252,79</span></div>
@@ -227,7 +206,7 @@ td.nd{color:var(--tinta-3);font-style:italic}
 <div class="par"><span class="rot">nov/2025</span><span class="val-ant">93.134</span></div>
 <div class="par destaque"><span class="rot">nov/2026</span><span class="val-atual">78.107</span></div>
 <p class="delta">-16,1%  (15.027 visitas a menos)</p>
-<p class="leitura">Na conta fechada do mês. A §5 explica por que a base de 2025 não é diretamente comparável, e por isso este card fica marcado como atenção, não como piora.</p>
+<p class="leitura">Na conta fechada do mês. A seção de tráfego e conversão explica por que a base de 2025 não é diretamente comparável, e por isso este card fica marcado como atenção, não como piora.</p>
 </article><article class="card tom-neutro">
 <h3>Investimento em mídia</h3>
 <div class="par"><span class="rot">nov/2025</span><span class="val-ant">R$ 40.019,60</span></div>
@@ -235,57 +214,43 @@ td.nd{color:var(--tinta-3);font-style:italic}
 <p class="delta">+51,8%  (R$ 20.726,97)</p>
 <p class="leitura">Mais da metade a mais de verba.</p>
 </article><article class="card tom-bom">
-<h3>Custo por pedido</h3>
+<h3>Investimento de mídia por pedido captado</h3>
 <div class="par"><span class="rot">nov/2025</span><span class="val-ant">R$ 46,86</span></div>
 <div class="par destaque"><span class="rot">nov/2026</span><span class="val-atual">R$ 44,96</span></div>
 <p class="delta">-4,0%</p>
-<p class="leitura">Mídia paga dividida pelos pedidos do mês, nos dois anos.</p>
+<p class="leitura">Investimento em mídia paga dividido por todos os pedidos captados no mês, nos dois anos.</p>
 </article><article class="card tom-ruim">
-<h3>Retorno sobre a receita captada</h3>
-<div class="par"><span class="rot">nov/2025</span><span class="val-ant">5,39x</span></div>
-<div class="par destaque"><span class="rot">nov/2026</span><span class="val-atual">4,59x</span></div>
+<h3>Receita captada por R$ 1 investido em mídia</h3>
+<div class="par"><span class="rot">nov/2025</span><span class="val-ant">R$ 5,39</span></div>
+<div class="par destaque"><span class="rot">nov/2026</span><span class="val-atual">R$ 4,59</span></div>
 <p class="delta">-14,8%</p>
 <p class="leitura">Receita captada dividida pelo investimento em mídia paga, nos dois anos.</p>
-</article></div></section><section><span class="secao-num">04</span><h2>O que ainda pode ser comparado com segurança</h2>
+</article></div></section><section><h2>O que ainda pode ser comparado com segurança</h2>
 <p class="sub">A loja trocou de plataforma no meio do ano. Esta seção diz quais números deste
 relatório comparam os dois anos e quais não comparam.</p>
-<div class="fluxos"><div class="fluxo"><h3>novembro de 2025</h3>
-<div class="etapa"><span class="e-rot">Receita captada</span><span class="e-val">R$ 215.883,79</span></div>
-<div class="etapa perda"><span class="e-rot">Cancelamento registrado</span><span class="e-val">− R$ 36.699,03</span></div>
-<div class="etapa final"><span class="e-rot">Receita faturada</span><span class="e-val">R$ 179.184,76</span></div>
-<span class="selo selo-neutro">83,00% da receita captada</span>
-<p class="fluxo-nota">Apurado na plataforma anterior.</p></div><div class="fluxo"><h3>novembro de 2026</h3>
-<div class="etapa"><span class="e-rot">Receita captada</span><span class="e-val">R$ 279.098,40</span></div>
-<div class="etapa perda"><span class="e-rot">Cancelamento registrado</span><span class="e-val">− R$ 1.370,60</span></div>
-<div class="etapa final"><span class="e-rot">Receita faturada</span><span class="e-val">R$ 277.727,80</span></div>
-<span class="selo selo-neutro">99,51% da receita captada</span>
-<p class="fluxo-nota">Apurado na plataforma própria, com cobertura de cancelamento desconhecida.</p></div></div>
 <div class="aviso aviso-atencao">
-<p><strong>Por que estes dois quadros não se comparam.</strong> Em agosto de 2026 a loja saiu
-da plataforma anterior e passou a operar em plataforma própria. A plataforma atual não
-apresenta a visão completa de receita cancelada que a anterior apresentava, e cancelamentos
-continuam existindo. O valor de R$ 1.370,60 registrado em novembro de 2026 não cobre
-necessariamente tudo o que foi cancelado no mês.</p>
-<p>A consequência é direta: <strong>receita faturada, receita cancelada e taxa de aprovação não
-são comparadas entre os dois anos neste relatório</strong>, e o retorno sobre a receita faturada
-também não. Os quatro valores existem no quadro comercial dos dois anos, e existir nos dois anos
-não os torna comparáveis. O que está registrado aparece no apêndice, marcado como não comparável.</p>
+<p><strong>O que mudou.</strong> Em agosto de 2026 a loja saiu da plataforma anterior e passou a operar em
+plataforma própria. Faturamento, cancelamento e aprovação de pagamento não têm a mesma cobertura
+nas duas plataformas, e cancelamentos continuam existindo.</p>
+<p><strong>A consequência.</strong> Este relatório <strong>não compara receita faturada,
+receita cancelada, taxa de aprovação nem o retorno sobre o faturado</strong> entre os dois anos.
+Os valores registrados ficam no apêndice, marcados como não comparáveis, e não são postos lado a
+lado aqui.</p>
 </div>
 <div class="aviso aviso-neutro">
-<p><strong>O que continua comparável.</strong> A <strong>receita captada</strong> e os
-<strong>pedidos captados</strong>, que vêm da mesma régua do quadro comercial nos dois anos; a
-<strong>taxa de conversão</strong> calculada sobre os pedidos captados; o <strong>ticket
-médio</strong>, que sai da divisão dos dois; as <strong>visitas</strong> do Google Analytics, com a
-ressalva de composição da §5; e o <strong>investimento em mídia</strong>, com as contas de
-eficiência construídas sobre ele. São essas as métricas comerciais que este relatório usa para
-comparar 2026 com 2025.</p>
+<p><strong>A base comercial deste relatório.</strong> <strong>Receita captada</strong> e
+<strong>pedidos captados</strong>, que vêm da mesma régua do quadro comercial nos dois anos. Deles
+saem a <strong>taxa de conversão</strong> e o <strong>ticket médio</strong>. As
+<strong>visitas</strong> vêm do Google Analytics, com a ressalva de composição que a seção de
+tráfego e conversão explica, e o <strong>investimento em mídia</strong> sustenta as contas de
+eficiência.</p>
 <p><strong>Pedido captado não é pedido pago.</strong> Este relatório não diz quantos daqueles
 pedidos viraram dinheiro, e não trata a captação como se dissesse.</p>
 </div>
 <div class="aviso aviso-neutro">
 <p><strong>O que destravaria esta leitura.</strong> Bastariam três coisas: definição contábil escrita da linha 'Receita Cancelada' na planilha, para 2025 e para 2026, confirmação de que a plataforma própria expõe o cancelamento com a mesma cobertura da plataforma anterior e reconciliação pedido a pedido de um mês qualquer entre a planilha e o gateway de pagamento.</p>
-</div></section><section><span class="secao-num">05</span><h2>Tráfego e conversão</h2>
-<p class="sub">À primeira vista, em novembro de 2026 a loja captou mais pedidos com menos gente no site. A leitura muda de sinal quando se constrói o cenário sem esse canal na base do ano anterior, e é o que esta seção mostra.</p>
+</div></section><section><h2>Tráfego e conversão</h2>
+<p class="sub">À primeira vista, em novembro de 2026 a loja captou mais pedidos com menos gente no site. A variação do tráfego muda de sinal quando se constrói o cenário sem anúncios no TikTok na base do ano anterior, e é o que esta seção mostra.</p>
 <div class="barras"><div class="barra-linha ant"><span class="barra-rot">Visitas · nov/2025</span>
 <span class="barra-trilho"><span class="barra-fill" style="width:100.0%"></span></span>
 <span class="barra-val">93.134</span></div><div class="barra-linha "><span class="barra-rot">Visitas · nov/2026</span>
@@ -308,27 +273,23 @@ tabela abaixo mostra as duas contas lado a lado.</p>
 <strong>cenário construído</strong>, não uma segunda medição: mostra o que os números de 2025
 diriam se aquele canal não estivesse na conta, e não prova que o público que compra cresceu nessa
 proporção. Os pedidos descontados (1 compra) vêm da atribuição do Google Analytics, porque o quadro
-comercial não separa pedidos por canal, e por isso são um <strong>valor derivado</strong>.
-Para testar a robustez: mesmo que aquele canal tivesse trazido 50 pedidos, 50 vezes o que foi
-registrado, a conversão ajustada de 2025 seria 1,38% e o ganho continuaria em torno de +0,35 p.p.,
-longe dos +0,81 p.p. da conta fechada.</p>
+comercial não separa pedidos por canal, e por isso são um <strong>valor derivado</strong>.</p>
 <div class="aviso aviso-neutro">
-<p><strong>A conta fechada é a medição. A base ajustada é um cenário.</strong> Na conta fechada do
-mês, que é o que os sistemas apuraram, a conversão subiu de 0,92% para 1,73%. No cenário da base ajustada, ela
-subiu de 1,46% para 1,73%. O cenário não é uma segunda medição: serve para mostrar o efeito da mudança de
-composição do tráfego sobre a leitura. Nenhum dos dois reparte a melhora entre desempenho do site e
-mudança de tráfego, e este relatório não faz essa separação.</p>
+<p><strong>É um cenário de comparação, não uma segunda medição.</strong> Na conta fechada do mês,
+que é o que os sistemas apuraram, a conversão subiu de 0,92% para 1,73%. No cenário, ela subiu de 1,46% para 1,73%. O
+cenário serve para mostrar o efeito da mudança de composição do tráfego sobre a leitura, e
+nenhuma das duas contas reparte a melhora entre desempenho do site e mudança de tráfego.</p>
 </div>
 <div class="aviso aviso-neutro">
 <p><strong>Qual medida de visitas este relatório usa.</strong> As visitas são medidas por dois lados, e em
 novembro de 2026 os dois não batem: o quadro comercial registra <strong>78.107</strong> e o agregado do Google
 Analytics, <strong>78.878</strong>, uma diferença de 771 visitas (0,99%). Os números acima usam o
 <strong>quadro comercial</strong>, por três razões: é dele que vem o corte entre mídia e orgânico, que soma
-exatamente o total do quadro; é nele que estão o custo por pedido, o retorno e a conversão declarada; e é a
+exatamente o total do quadro; é dele que saem as contas de eficiência e a conversão declarada; e é a
 fonte que governa os indicadores comerciais deste relatório. Pela régua do Google Analytics a leitura seria
 <strong>-15,3%</strong> de tráfego (em vez de -16,1%), conversão de <strong>1,71%</strong> (em vez de 1,73%) e variação de
-<strong>+0,80 p.p.</strong> em vez de +0,81 p.p., e <strong>nenhuma conclusão deste relatório muda de direção entre as duas réguas</strong>. A diferença está na §13 e não foi ajustada nem escondida.</p>
-</div></section><section><span class="secao-num">06</span><h2>Ticket e volume</h2>
+<strong>+0,80 p.p.</strong> em vez de +0,81 p.p., e <strong>nenhuma conclusão deste relatório muda de direção entre as duas réguas</strong>. A diferença está no apêndice e não foi ajustada nem escondida.</p>
+</div></section><section><h2>Ticket e volume</h2>
 <p class="sub">Cada pedido valeu R$ 46,20 a menos. Ainda assim a receita subiu 29,3%. Esta seção mostra como.</p>
 <div class="tabela-caixa"><table><thead><tr><th></th><th>nov/2025</th><th>nov/2026</th><th>Variação</th></tr></thead><tbody><tr><td>Pedidos</td><td>854</td><td>1.351</td><td><span class="bom">+58,2%</span></td></tr><tr><td>Ticket médio</td><td>R$ 252,79</td><td>R$ 206,59</td><td><span class="ruim">-18,3%</span></td></tr><tr><td><strong>Receita captada</strong></td><td>R$ 215.883,79</td><td>R$ 279.098,40</td><td><span class="bom">+29,3%</span></td></tr></tbody></table></div>
 <p>A conta fecha por <strong>multiplicação</strong>, não por soma. Os pedidos ficaram <strong>1,582 vez</strong>
@@ -343,13 +304,13 @@ exatamente a variação de <strong>+29,3%</strong> da receita captada. Somar as 
 <span class="barra-val">+R$ 160.469,74</span></div><div class="barra-linha alerta"><span class="barra-rot">Ticket  (subtraiu)</span>
 <span class="barra-trilho"><span class="barra-fill" style="width:38.9%"></span></span>
 <span class="barra-val">-R$ 62.422,68</span></div></div>
-<p class="nota">Leitura sequencial, na ordem tráfego, conversão e ticket. Somadas sem
+<p class="nota"><strong>Decomposição sequencial ilustrativa</strong>, na ordem tráfego, conversão e ticket. Somadas sem
 arredondamento, as três forças dão exatamente R$ 63.214,61, a variação real da receita captada. A ordem
-influencia a repartição entre os fatores. O total, não. Esta é uma repartição contábil do
-resultado, não uma prova de que um fator causou o outro.</p>
+influencia a repartição entre os fatores. O total, não. A magnitude em reais de cada fator
+não é contribuição causal: é uma repartição contábil do resultado.</p>
 <div class="aviso aviso-atencao">
 <p><strong>Por que o ticket caiu: não sabemos.</strong> Novembro é mês promocional, o que pode pressionar o ticket. Os dados disponíveis não permitem separar quanto da queda veio de desconto e quanto veio de mudança no mix de produtos.</p>
-</div></section><section><span class="secao-num">07</span><h2>Investimento e eficiência</h2>
+</div></section><section><h2>Investimento e eficiência</h2>
 <p class="sub">Duas perguntas diferentes: <em>quanto</em> a operação investiu e <em>quão bem</em> esse
 dinheiro trabalhou. Elas não têm a mesma resposta.</p>
 <h3>Escala</h3>
@@ -362,35 +323,36 @@ dinheiro trabalhou. Elas não têm a mesma resposta.</p>
 <h3 style="margin-top:28px">Eficiência</h3>
 <p>A tabela abaixo compara <strong>mídia paga contra mídia paga</strong> nos dois anos, que é o
 único denominador que existe dos dois lados. É esta a leitura que o relatório usa.</p>
-<div class="tabela-caixa"><table><thead><tr><th></th><th>nov/2025</th><th>nov/2026</th><th>Variação</th></tr></thead><tbody><tr><td>Custo por pedido (CPA)</td><td>R$ 46,86</td><td>R$ 44,96</td><td><span class="bom">-4,0%</span></td></tr><tr><td>Retorno sobre a receita captada (ROAS)</td><td>5,39x</td><td>4,59x</td><td><span class="ruim">-14,8%</span></td></tr><tr><td>Custo por visita</td><td>R$ 0,43</td><td>R$ 0,78</td><td><span class="ruim">+81,0%</span></td></tr></tbody></table></div>
-<p>Três leituras saem daí. O <strong>custo por pedido caiu 4,0%</strong>: a loja gastou R$ 1,90 a menos do que em novembro de 2025 para trazer
-cada pedido. O <strong>retorno sobre a receita captada caiu 14,8%</strong>. E o <strong>custo por visita
-subiu 81,0%</strong>, que é a conta que mais depende da base de comparação.</p>
+<div class="tabela-caixa"><table><thead><tr><th></th><th>nov/2025</th><th>nov/2026</th><th>Variação</th></tr></thead><tbody><tr><td>Investimento de mídia por pedido captado</td><td>R$ 46,86</td><td>R$ 44,96</td><td><span class="bom">-4,0%</span></td></tr><tr><td>Receita captada por R$ 1 investido em mídia</td><td>R$ 5,39</td><td>R$ 4,59</td><td><span class="ruim">-14,8%</span></td></tr><tr><td>Investimento de mídia por sessão do site</td><td>R$ 0,43</td><td>R$ 0,78</td><td><span class="ruim">+81,0%</span></td></tr></tbody></table></div>
+<p>Três leituras saem daí. O <strong>investimento de mídia por pedido captado caiu 4,0%</strong>: a loja investiu em mídia R$ 1,90 a menos por pedido captado do que em novembro de 2025.
+A <strong>receita captada por R$ 1 investido em mídia caiu 14,8%</strong>. E o <strong>investimento de
+mídia por sessão do site subiu 81,0%</strong>, que é a conta que mais depende da base de comparação.</p>
 <div class="aviso aviso-neutro">
-<p><strong>O custo por visita merece a correção da §5.</strong> A base de 2025 inclui as 34.815
-visitas de anúncios no TikTok. Esse canal quase não registrou compra no Google Analytics, e por isso essas visitas barateavam o indicador. Comparando o investimento de mídia dos dois anos sobre a base já ajustada de
-2025 (R$ 0,69 por visita), o custo em 2026 subiu 13,3%, e não os +81,0% da conta fechada.</p>
+<p><strong>Esta última merece a correção que a seção de tráfego e conversão explica.</strong> A base de 2025 inclui as
+34.815 visitas de anúncios no TikTok. Esse canal quase não registrou compra no Google Analytics, e por isso essas visitas puxavam o indicador para baixo. Comparando o investimento de mídia dos dois anos sobre a base já ajustada de
+2025 (R$ 0,69 por sessão), o indicador em 2026 subiu 13,3%, e não os +81,0% da conta fechada.</p>
 </div>
 <div class="aviso aviso-atencao">
 <p><strong>Uma leitura alternativa, para quem acompanha a verba total.</strong> O quadro de
 2026 traz também R$ 3.027,62 de impulsionamento, 4,7% do investimento total de R$ 63.774,19.
 O quadro de 2025 não tem essa linha. São bases diferentes, e por isso os dois totais
 não se comparam. Se ainda
-assim a conta for feita sobre o total de 2026, o custo por pedido fica em R$ 47,21 (+0,7%),
-o retorno sobre a receita captada em 4,38x (-18,9%) e o custo por visita em R$ 0,82 (+90,0%). O retorno sobre a receita captada e o custo por visita mantêm a direção; o custo por pedido muda conforme a base: cai 4,0% na base de mídia paga e sobe 0,7% na base total.</p>
+assim a conta for feita sobre o total de 2026, o investimento por pedido captado fica em
+R$ 47,21 (+0,7%), a receita captada por R$ 1 investido em R$ 4,38 (-18,9%) e o investimento por sessão em R$ 0,82
+(+90,0%). A receita captada por R$ 1 investido em mídia e o investimento de mídia por sessão do site mantêm a direção; o investimento de mídia por pedido captado muda conforme a base: cai 4,0% na base de mídia paga e sobe 0,7% na base total.</p>
 </div>
-<p><strong>A base muda a resposta, e isso precisa ser dito.</strong> O retorno sobre a receita captada e o custo por visita têm a mesma direção
-nas duas bases. Mas há uma exceção: o custo por pedido vai de +0,7% na base total para -4,0% na base só mídia.</p>
+<p><strong>A base muda a resposta, e isso precisa ser dito.</strong> A receita captada por R$ 1 investido em mídia e o investimento de mídia por sessão do site têm a mesma direção
+nas duas bases. Mas há uma exceção: o investimento de mídia por pedido captado vai de +0,7% na base total para -4,0% na base só mídia.</p>
 <p>Ou seja: a pergunta &ldquo;a mídia ficou mais ou menos eficiente?&rdquo; não tem uma resposta única aqui,
 porque 2025 não permite montar o mesmo denominador. <strong>O que se pode afirmar sem depender da base</strong>
-é o que os dois indicadores concordantes mostram: o retorno sobre a receita captada piorou 18,9% na base total e 14,8% na base só mídia, e a direção é a mesma nas duas; o custo por visita piorou 13,3% quando se compara o investimento de mídia dos dois anos sobre as visitas totais, já descontado de 2025 o canal pago que quase não registrou compra no Google Analytics, que é a leitura usada neste relatório; sem o ajuste, as duas bases de investimento mostram 90,0% e 81,0%, porque o denominador de 2025 ainda carrega o tráfego que quase não registrou compra no Google Analytics.</p>
-</section><section><span class="secao-num">08</span><h2>Como novembro de 2026 foi composto</h2>
+é o que os dois indicadores concordantes mostram: a receita captada por R$ 1 investido em mídia piorou 18,9% na base total e 14,8% na base só mídia; o investimento de mídia por sessão do site piorou 13,3% quando se compara o investimento de mídia dos dois anos sobre as visitas totais, já descontado de 2025 o canal pago que quase não registrou compra no Google Analytics, que é a leitura usada neste relatório; sem o ajuste, as duas bases de investimento mostram 90,0% e 81,0%, porque o denominador de 2025 ainda o carrega.</p>
+</section><section><h2>Como novembro de 2026 foi composto</h2>
 <p class="sub">Esta seção <strong>não</strong> compara os dois anos. Ela descreve só novembro de 2026, porque
 o quadro de 2025 não traz essas divisões.</p>
 <h3>De onde vieram as visitas</h3>
 <div class="barras"><div class="barra-linha "><span class="barra-rot">Mídia paga</span>
 <span class="barra-trilho"><span class="barra-fill" style="width:76.6%"></span></span>
-<span class="barra-val">59.865  (76,6%)</span></div><div class="barra-linha "><span class="barra-rot">Orgânico e direto</span>
+<span class="barra-val">59.865  (76,6%)</span></div><div class="barra-linha "><span class="barra-rot">Sessões orgânicas</span>
 <span class="barra-trilho"><span class="barra-fill" style="width:23.4%"></span></span>
 <span class="barra-val">18.242  (23,4%)</span></div></div>
 <h3 style="margin-top:26px">Clientes novos e clientes que voltaram</h3>
@@ -399,62 +361,60 @@ o quadro de 2025 não traz essas divisões.</p>
 <p class="nota">Participação de mídia e orgânico calculada sobre as visitas do quadro comercial: valores
 <strong>derivados</strong>, não lidos diretamente. O quadro de 2025 não separa visitas de mídia nem pedidos
 por aquisição e retenção, e por isso nada aqui é comparado entre os anos.</p>
-</section><section><span class="secao-num">09</span><h2>O que mudou nas plataformas de anúncio</h2>
-<p class="sub">Quatro mudanças medidas nas contas de mídia entre os dois meses. Cada item diz o
+</section><section><h2>O que mudou nas plataformas de anúncio</h2>
+<p class="sub">Quatro diferenças observadas nas contas de mídia entre os dois meses. Cada item diz o
 que mudou e o que os números mostraram no mesmo período. Coincidir no tempo não é causar, e
 nenhum destes itens é apresentado como causa dos resultados das seções anteriores.</p>
 <ul class="achados"><li class="achado atencao"><span class="marca"></span><div class="corpo">
-<h4>Um canal pago que estava em 2025 não aparece em 2026</h4><p>Em novembro de 2025, <strong>34.815 visitas</strong> (37,4% de todo o tráfego) vieram de anúncios no TikTok, que registrou <strong>1 compra</strong> no mês inteiro. Essa compra vem da atribuição do Google Analytics, não do quadro comercial. Nos dados de novembro de 2026 esse canal não aparece, e este relatório não tem como dizer se foi desligado, renomeado ou apenas deixou de ser identificado. <em>Depois disso:</em> o tráfego total ficou menor. No cenário recontado sem aquele canal, as visitas do cenário sobem +33,9%, que é cenário e não uma segunda medição de audiência.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
-<h4>No Meta, o alcance subiu e a frequência caiu</h4><p>O alcance subiu +396,0% (422.741 para 2.096.722 pessoas) e a frequência caiu de 3,65 para 1,90 exibições por pessoa. O custo por mil exibições caiu 41,4%. <em>Depois disso:</em> os cliques no link subiram +46,1% e as visitas à página de destino, +35,0%. Mas as adições ao carrinho registradas pela plataforma <strong>caíram 19,5%</strong>.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
-<h4>O clique no Google ficou muito mais caro</h4><p>O custo por clique saiu de R$ 0,46 para R$ 1,02 (+123,6%). A conta comprou 45,7% menos exibições e 36,1% menos cliques, com 42,9% mais verba. <em>Depois disso:</em> as compras atribuídas ao Google subiram +73,2% e o retorno sobre compra passou de 4,80x para 5,56x. Menos cliques, mais caros, e com melhor retorno pela régua do próprio Google.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
-<h4>A contagem de conversões do Google mudou de composição</h4><p>Em novembro de 2025 o Google atribuía a si <strong>uma</strong> ação de conversão, e era compra. Em novembro de 2026 conta <strong>três</strong>, e uma delas, um evento de contato sem receita, responde por 26,3% do total. <em>O que isso significa na prática:</em> o total de conversões do Google deixa de ser comparável com 2025, quando contava só compra. Passa a misturar compra com contato. Este relatório não mede quanto vale um contato, então não o chama de melhor nem de pior: apenas de <strong>não somável</strong> com as compras. Para dimensionar: esse mesmo evento respondeu por 49,5% em setembro e 51,8% em outubro, então em novembro a parcela sem receita é menor que nos dois meses anteriores.</p></div></li></ul></section><section><span class="secao-num">10</span><h2>O que melhorou</h2>
+<h4>Um canal pago que estava em 2025 não aparece em 2026</h4><p>Em novembro de 2025, <strong>34.815 visitas</strong> (37,4% de todo o tráfego) vieram de anúncios no TikTok, que registrou <strong>1 compra</strong> no mês inteiro. Essa compra vem da atribuição do Google Analytics, não do quadro comercial. Nos dados de novembro de 2026 esse canal não aparece, e este relatório não tem como dizer se foi desligado, renomeado ou apenas deixou de ser identificado. <em>No mesmo comparativo:</em> o tráfego total ficou menor. No cenário recontado sem aquele canal, as visitas do cenário sobem +33,9%, que é cenário e não uma segunda medição de audiência.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
+<h4>No Meta, o alcance subiu e a frequência caiu</h4><p>O alcance subiu 396,0% (422.741 para 2.096.722 pessoas) e a frequência, de 3,65 para 1,90 exibições por pessoa (-48,0%). O custo por mil exibições caiu 41,4%. <em>No mesmo comparativo:</em> os cliques no link subiram 46,1%. A plataforma também registra as visitas à página de destino (+35,0%) e as adições ao carrinho (-19,5%), mas são eventos disparados pelo site, e a stack de medição foi reimplementada entre os dois meses: a <strong>comparabilidade entre os anos não está estabelecida</strong>, e por isso esses sinais não são lidos aqui como mudança de comportamento.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
+<h4>O clique no Google ficou muito mais caro</h4><p>O custo por clique saiu de R$ 0,46 para R$ 1,02 (+123,6%). A conta comprou 45,7% menos exibições e 36,1% menos cliques, com 42,9% mais verba. <em>No mesmo comparativo:</em> as compras atribuídas ao Google subiram +73,2% e o retorno sobre compra passou de 4,80x para 5,56x. Menos cliques, mais caros, e com melhor retorno pela régua do próprio Google.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
+<h4>A contagem de conversões do Google mudou de composição</h4><p>Em novembro de 2025 o Google atribuía a si <strong>uma</strong> ação de conversão, e era compra. Em novembro de 2026 conta <strong>três</strong>, e uma delas, um evento de contato sem receita, responde por 26,3% do total. O total de conversões do Google deixa de ser comparável com 2025, que contava só compra: passa a misturar compra com contato. Este relatório não mede quanto vale um contato, então não o chama de melhor nem de pior, apenas de <strong>não somável</strong> com as compras. Para dimensionar: esse mesmo evento respondeu por 49,5% em setembro e 51,8% em outubro, então em novembro a parcela sem receita é menor que nos dois meses anteriores.</p></div></li></ul></section><section><h2>O que melhorou</h2>
 <ul class="achados"><li class="achado bom"><span class="marca"></span><div class="corpo">
-<h4>A taxa de conversão, que subiu nesta janela</h4><p>De 0,92% para <strong>1,73%</strong>. Vem do quadro comercial, e não de régua de plataforma de anúncio, e é o fator que mais somou na repartição da §6: R$ 160.469,74 a mais de receita captada.</p></div></li><li class="achado bom"><span class="marca"></span><div class="corpo">
-<h4>Volume de pedidos</h4><p>1.351 pedidos contra 854: <strong>497 pedidos a mais</strong> (+58,2%). Este relatório compara apenas novembro de 2026 com novembro de 2025; não há série histórica aqui para dizer se é um recorde.</p></div></li><li class="achado neutro"><span class="marca"></span><div class="corpo">
-<h4>Cenário ajustado, sem o canal que não aparece em 2026</h4><p>No cenário de base ajustada, o que resta de 2025 é o tráfego <em>fora</em> do canal que não aparece em 2026, e os pedidos descontados são os que o Google Analytics atribuía àquele canal. Sobre o restante, este relatório não afirma quanto comprava: o que muda é que as duas pontas da comparação deixam de ter composições tão diferentes. Nessa base, o volume de visitas cresceu 33,9% e a conversão ganhou 0,27 p.p.</p></div></li><li class="achado bom"><span class="marca"></span><div class="corpo">
-<h4>Quem já esteve no site converte 3,2 vezes mais</h4><p>Os visitantes recorrentes converteram a <strong>2,57%</strong> contra 0,81% dos visitantes que chegaram pela primeira vez, e são só <strong>26,2% das visitas</strong> (20.358 de 77.839 separadas por público). Este relatório compara apenas esses dois públicos: 6,8% das visitas separadas por público (5.317 de 77.839) chegaram sem classificação e não entram em nenhum dos dois lados. Atenção à régua: o Google Analytics identifica esse grupo por já ter estado no site, não por ter comprado antes, e não é o mesmo grupo que a retenção do quadro comercial, na §8. Não há ação registrada mirando esse grupo.</p></div></li><li class="achado bom"><span class="marca"></span><div class="corpo">
-<h4>O desempenho que o Google atribui a si melhorou</h4><p>Compras atribuídas subiram 73,2% (302,69 para 524,11, lembrando que o Google conta <strong>fração</strong> de conversão, não pedido inteiro) e o retorno sobre compra, +15,7%. Mesmo com o clique custando mais que o dobro (R$ 0,46 para R$ 1,02). São números que a <strong>própria plataforma</strong> se atribui: mostram que a conta do Google melhorou pela régua dela, e não provam venda que não teria acontecido sem ela.</p></div></li></ul></section><section><span class="secao-num">11</span><h2>O que piorou e o que merece atenção</h2>
+<h4>A taxa de conversão, que subiu nesta janela</h4><p>De 0,92% para <strong>1,73%</strong>. Vem do quadro comercial, e não de régua de plataforma de anúncio, e é o fator que mais somou na repartição da receita: R$ 160.469,74 a mais de receita captada.</p></div></li><li class="achado bom"><span class="marca"></span><div class="corpo">
+<h4>Volume de pedidos</h4><p>1.351 pedidos contra 854: <strong>497 pedidos a mais</strong> (+58,2%). Este relatório compara apenas novembro de 2026 com novembro de 2025; não há série histórica aqui para dizer se é um recorde.</p></div></li><li class="achado bom"><span class="marca"></span><div class="corpo">
+<h4>O desempenho que o Google atribui a si melhorou</h4><p>Compras atribuídas subiram 73,2% (302,69 para 524,11, lembrando que o Google conta <strong>fração</strong> de conversão, não pedido inteiro) e o retorno sobre compra, +15,7%. Mesmo com o clique custando mais que o dobro (R$ 0,46 para R$ 1,02). São números que a <strong>própria plataforma</strong> se atribui: mostram que a conta do Google melhorou pela régua dela, e não provam venda que não teria acontecido sem ela.</p></div></li></ul></section><section><h2>O que piorou e o que merece atenção</h2>
 <ul class="achados"><li class="achado ruim"><span class="marca"></span><div class="corpo">
-<h4>O Google Analytics ficou 6 dias sem registrar compras</h4><p>Nos dias 02/11, 06/11, 08/11, 15/11, 22/11, 28/11, o Google Analytics registrou <strong>546 inícios de checkout</strong>, que são pessoas que clicaram para finalizar a compra, e <strong>nenhuma compra</strong>. Outros 3 dias registraram quase nada (01/11 com 1 compra em 41 checkouts, 07/11 com 4 compras em 46 checkouts, 20/11 com 3 compras em 91 checkouts). O quadro comercial registra 1.351 pedidos no mês, mas é mensal: <strong>não distribui os pedidos por dia</strong>, então não é possível dizer quantos desses pedidos aconteceram justamente nesses dias. O que se vê é o <strong>sistema de medição</strong> deixar de registrar compras, e isso não diz se a loja vendeu ou não naqueles dias: a loja e o sistema que a mede são coisas diferentes, e o que falhou aqui foi o segundo. Enquanto isso não for corrigido, a contagem <em>diária</em> de compras do Google Analytics e a atribuição por canal, campanha ou produto não sustentam leitura comercial. O total do mês continua sendo o do quadro comercial.</p></div></li><li class="achado ruim"><span class="marca"></span><div class="corpo">
-<h4>O ticket médio caiu quase um quinto</h4><p>De R$ 252,79 para R$ 206,59 (-18,3%). O volume compensou a queda do ticket: mais 58,2% de pedidos contra menos 18,3% de ticket, e o produto dos dois dá exatamente a variação de +29,3% da receita captada. Um ticket menor com visita mais cara <em>pode</em> pressionar a margem por pedido. A margem não é medida por este relatório, então isto fica como pergunta, não como conclusão.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
-<h4>A visita ficou mais cara e o retorno sobre a receita captada caiu</h4><p>Comparando mídia paga contra mídia paga, o retorno sobre a receita captada saiu de 5,39x para 4,59x (-14,8%). A verba ficou 51,8% a mais e a receita captada, 29,3% a mais. O retorno é a receita dividida pela verba, então a conta é de proporção e não de subtração: <strong>1,293</strong> dividido por <strong>1,518</strong> dá <strong>0,852</strong>, que é a queda de 14,8% do retorno. Na mesma base, o <strong>custo por pedido caiu 4,0%</strong>, então as duas contas de eficiência não dizem a mesma coisa. O custo por visita subiu 13,3% mesmo na base ajustada, comparando o investimento de mídia dos dois anos sobre a base de visitas ajustada da §5. Isso marca o limite do que foi medido: a visita ficou mais cara, e o custo por pedido depende da base de investimento (§7), e as duas leituras não apontam na mesma direção. Este relatório mede esta janela; não projeta dezembro.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
-<h4>No Meta, mais cliques e menos carrinho</h4><p>Com 51,3% a mais de verba, os cliques no link que a plataforma registra subiram 46,1%, e as adições ao carrinho que ela registra caíram 19,5%, com a passagem de clique para visita à página caindo 6,86 p.p. Todos esses números são da régua do Meta, não do site. Vale investigar se a mudança de alcance trouxe público menos pronto para comprar.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
-<h4>O Meta declara mais compras do que a loja teve pedidos</h4><p>Compras atribuídas pelo Meta em novembro de 2026: <strong>1.708</strong>. Pedidos no quadro comercial, somando a loja inteira, inclusive o que não veio do Meta: <strong>1.351</strong>. Em novembro de 2025 foram 1.122 contra 854. São réguas diferentes e não se dividem entre si; a comparação serve só para mostrar que o número da plataforma não cabe dentro do total real. Os números que o Meta atribui a si servem para comparar anúncios entre si, nunca para medir o faturamento.</p></div></li></ul></section><section><span class="secao-num">12</span><h2>Três prioridades para dezembro</h2>
+<h4>O Google Analytics ficou 6 dias sem registrar compras</h4><p>Nos dias 02/11, 06/11, 08/11, 15/11, 22/11, 28/11, o Google Analytics registrou <strong>546 inícios de checkout</strong>, que são pessoas que clicaram para finalizar a compra, e <strong>nenhuma compra</strong>. Outros 3 dias registraram quase nada (01/11 com 1 compra em 41 checkouts, 07/11 com 4 compras em 46 checkouts, 20/11 com 3 compras em 91 checkouts). O que falhou aqui foi o <strong>sistema de medição</strong>: o quadro comercial registra 1.351 pedidos no mês, mas é mensal, e <strong>não distribui os pedidos por dia</strong>, então o que a loja fez naqueles dias continua sem leitura diária. Enquanto isso não for corrigido, a contagem <em>diária</em> de compras do Google Analytics e a atribuição por canal, campanha ou produto não sustentam leitura comercial. O total do mês continua sendo o do quadro comercial.</p></div></li><li class="achado ruim"><span class="marca"></span><div class="corpo">
+<h4>O ticket médio caiu quase um quinto</h4><p>De R$ 252,79 para R$ 206,59 (-18,3%). O volume compensou a queda do ticket: mais 58,2% de pedidos contra menos 18,3% de ticket, e o produto dos dois dá exatamente a variação de +29,3% da receita captada. Um ticket menor, com mais investimento de mídia por sessão, <em>pode</em> pressionar a margem por pedido. A margem não é medida por este relatório, então isto fica como pergunta, não como conclusão.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
+<h4>O investimento de mídia por sessão subiu e a receita captada por R$ 1 investido caiu</h4><p>Comparando mídia paga contra mídia paga, a receita captada por R$ 1 investido em mídia saiu de R$ 5,39 para R$ 4,59 (-14,8%). A verba ficou 51,8% a mais e a receita captada, 29,3% a mais. O retorno é a receita dividida pela verba, não a diferença entre as duas variações: <strong>1,293</strong> dividido por <strong>1,518</strong> dá <strong>0,852</strong>, que é a queda de 14,8% do retorno. Na mesma base, o <strong>investimento por pedido captado caiu 4,0%</strong>, então as duas contas de eficiência não dizem a mesma coisa. O investimento de mídia por sessão subiu 13,3% mesmo na base ajustada, comparando o investimento de mídia dos dois anos sobre a base de visitas ajustada da seção de tráfego e conversão.</p></div></li><li class="achado atencao"><span class="marca"></span><div class="corpo">
+<h4>O Meta declara mais compras do que a loja teve pedidos</h4><p>Compras atribuídas pelo Meta em novembro de 2026: <strong>1.708</strong>. Pedidos no quadro comercial, somando a loja inteira, inclusive o que não veio do Meta: <strong>1.351</strong>. Em novembro de 2025 foram 1.122 contra 854. São réguas diferentes e não se dividem entre si; a comparação serve só para mostrar que o número da plataforma não cabe dentro do total real. Os números que o Meta atribui a si servem para comparar anúncios entre si, nunca para medir o faturamento.</p></div></li></ul></section><section><h2>Três prioridades para dezembro</h2>
 <p class="sub">Nascem do que este relatório mediu, não de boas práticas genéricas.</p>
 <ol class="prioridades">
-<li class="prio"><h4>Preservar a conversão conquistada</h4>
-<p>A conversão subiu 0,81 p.p. de 0,92% para 1,73% e foi o fator que mais somou em reais: R$ 160.469,74 a mais na repartição da §6.
-Parte desse salto é desempenho e parte é composição de tráfego, e a §5 mostra que, mesmo descontando o canal que não aparece em 2026, o avanço se mantém (+0,27 p.p. na base ajustada).</p>
-<p class="porque">Por que é a prioridade número um: foi o que sustentou o mês inteiro.
+<li class="prio"><h4>Preservar a melhora de conversão observada</h4>
+<p>A conversão subiu 0,81 p.p. de 0,92% para 1,73% e foi o fator que mais somou na repartição da receita: R$ 160.469,74 a mais de receita captada.
+Uma parte da diferença é explicada pela mudança na composição do tráfego, e a seção de tráfego e conversão mostra que, mesmo descontando o canal que não aparece em 2026, o avanço se mantém (+0,27 p.p. na base
+ajustada).</p>
+<p class="porque">Por que é a prioridade número um: é o fator de maior peso positivo na repartição da receita.
 Visitas caíram 16,1% e o ticket caiu 18,3%, e ainda assim a loja captou mais pedidos, porque uma parcela maior de quem entrou fez pedido.
 Se a conversão voltar ao patamar de 2025 com o tráfego de hoje, a receita cai junto.
 Proteger esse ganho vale mais do que buscar volume novo de visitas.</p></li>
 <li class="prio"><h4>Recuperar ticket sem desmontar o volume</h4>
-<p>O ticket caiu 18,3% de R$ 252,79 para R$ 206,59 e subtraiu R$ 62.422,68 da receita captada, segundo a repartição da §6.
+<p>O ticket caiu 18,3% de R$ 252,79 para R$ 206,59 e subtraiu R$ 62.422,68 da receita captada, segundo a repartição da receita.
 A causa da queda do ticket não está registrada, e as fontes deste relatório não separam desconto de mudança no mix de produtos.</p>
-<p class="porque">Por que esse caminho: um ticket menor com visita mais cara <em>pode</em> pressionar a margem por pedido. Um ponto de partida medido é que os visitantes recorrentes convertem a 2,57%,
-contra 0,81% de quem chega pela primeira vez, e são só <strong>26,2% das visitas</strong> (20.358 de 77.839 separadas por público). Testar a venda para quem já
-conhece a loja pode elevar o valor por pedido, e essa diferença é observada entre públicos, não
-um efeito já medido de alguma iniciativa. O teste precisa de meta declarada antes, em receita por
-pedido e número de pedidos, para que dezembro possa dizer se funcionou.</p></li>
+<p class="porque">Por que esse caminho: um ticket menor, com mais investimento de mídia por sessão, <em>pode</em> pressionar a margem por pedido. Um caminho a testar é a composição da cesta, com
+kits e produtos complementares, e nenhum dado deste relatório diz qual mecânica funciona melhor:
+isto é um <strong>teste</strong>, não uma solução comprovada. O teste precisa de meta declarada
+antes, em ticket médio, número de pedidos e receita captada, para que dezembro possa dizer se
+funcionou.</p></li>
 <li class="prio"><h4>Restabelecer a medição: cancelamento e compras no Google Analytics</h4>
 <p>Duas lacunas de medição impedem conclusões que a operação precisa. A plataforma atual não
 expõe a visão completa de cancelamento, e por isso este relatório não consegue dizer quanto da
-receita captada chegou a virar faturamento (§4). E em 6 dos 30 dias de novembro o Google Analytics
+receita captada chegou a virar faturamento. E em 6 dos 30 dias de novembro o Google Analytics
 registrou inícios de checkout e nenhuma compra; em outros 3, a contagem ficou muito abaixo do movimento do dia. São 9 dos 30 dias com sinal de medição comprometida.</p>
-<p class="porque">Por que importa agora: dezembro é o próximo mês a ser medido, e as duas
-correções precisam estar de pé antes dele. Sem a primeira, a comparação de faturamento continua
-impossível e a taxa de aprovação segue sem lastro. Sem a segunda, não dá para dizer qual campanha,
-qual produto ou qual canal gerou o resultado, só o total do mês pelo quadro comercial. Toda a
-análise de <em>onde</em> melhorar depende das duas.</p></li>
-</ol></section><section><span class="secao-num">13</span><h2>Apêndice de métricas</h2>
+<p class="porque">Por que importa agora: dezembro <strong>já está em andamento</strong>, então
+essas correções precisam ser priorizadas agora. Sem a primeira, a comparação de faturamento
+continua impossível e a taxa de aprovação segue sem lastro. Sem a segunda, não dá para dizer qual
+campanha, qual produto ou qual canal gerou o resultado, só o total do mês pelo quadro
+comercial.</p></li>
+</ol></section><section><h2>Apêndice de métricas</h2>
 <p class="sub">Tudo o que foi usado neste relatório, com a variação calculada. <strong>N/D</strong> significa
 que o dado não existe naquele ano, e <strong>não comparável</strong> significa que ele existe nos dois
 mas a régua mudou entre eles. Nenhum campo foi preenchido com zero para completar a tabela.
 As variações saem dos valores <strong>sem arredondamento</strong>, então refazer a conta pelas colunas, que
-estão arredondadas, pode dar uma diferença de alguns décimos, maior nos indicadores de centavos como o custo
-por visita e o custo por clique.</p>
-<div class="tabela-caixa"><table><thead><tr><th>Métrica</th><th>nov/2025</th><th>nov/2026</th><th>Variação</th><th>Variação %</th><th>Leitura</th></tr></thead><tbody><tr class="grupo"><td colspan="6">Receita</td></tr><tr><td>Receita captada</td><td>R$ 215.883,79</td><td>R$ 279.098,40</td><td>R$ 63.214,61</td><td>+29,3%</td><td>Captou mais</td></tr><tr><td>Receita faturada</td><td>R$ 179.184,76</td><td>R$ 277.727,80</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos · ver §4</span></td></tr><tr><td>Receita cancelada</td><td>R$ 36.699,03</td><td>R$ 1.370,60</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos · ver §4</span></td></tr><tr><td>Aprovação de pagamento</td><td>83,00%</td><td>99,51%</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos · ver §4</span></td></tr><tr class="grupo"><td colspan="6">Pedidos e ticket</td></tr><tr><td>Pedidos captados</td><td>854</td><td>1.351</td><td>497</td><td>+58,2%</td><td>497 pedidos a mais</td></tr><tr><td>Pedidos faturados</td><td><span class="nd">N/D</span></td><td>1.349</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não informa pedidos faturados</td></tr><tr><td>Ticket médio</td><td>R$ 252,79</td><td>R$ 206,59</td><td>-R$ 46,20</td><td>-18,3%</td><td>Cada pedido valeu menos</td></tr><tr class="grupo"><td colspan="6">Tráfego e conversão</td></tr><tr><td>Visitas (total)</td><td>93.134</td><td>78.107</td><td>-15.027</td><td>-16,1%</td><td>Ver a base ajustada abaixo</td></tr><tr><td>Visitas (base ajustada)</td><td>58.319</td><td>78.107</td><td>19.788</td><td>+33,9%</td><td>Cenário sem o canal pago que quase não registrou compra no Google Analytics · derivado</td></tr><tr><td>Taxa de conversão</td><td>0,92%</td><td>1,73%</td><td>+0,81 p.p.</td><td><span class="nd">não se aplica</span></td><td>Variação em pontos percentuais</td></tr><tr><td>Conversão (base ajustada)</td><td>1,46%</td><td>1,73%</td><td>+0,27 p.p.</td><td><span class="nd">não se aplica</span></td><td>Cenário derivado · ver §5</td></tr><tr><td>Visitas de mídia</td><td><span class="nd">N/D</span></td><td>59.865</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não traz este corte</td></tr><tr><td>Visitas orgânicas</td><td><span class="nd">N/D</span></td><td>18.242</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não traz este corte</td></tr><tr class="grupo"><td colspan="6">Investimento e eficiência</td></tr><tr><td>Investimento em mídia paga</td><td>R$ 40.019,60</td><td>R$ 60.746,57</td><td>R$ 20.726,97</td><td>+51,8%</td><td>Mais da metade a mais</td></tr><tr><td>Impulsionamento</td><td><span class="nd">N/D</span></td><td>R$ 3.027,62</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não traz esta linha</td></tr><tr><td>Investimento total</td><td><span class="nd">N/D</span></td><td>R$ 63.774,19</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 só declara investimento de mídia</td></tr><tr><td>Custo por pedido · mídia paga nos dois anos</td><td>R$ 46,86</td><td>R$ 44,96</td><td>-R$ 1,90</td><td>-4,0%</td><td>Leitura usada no relatório</td></tr><tr><td>Retorno sobre a receita captada · mídia paga nos dois anos</td><td>5,39x</td><td>4,59x</td><td>-0,80x</td><td>-14,8%</td><td>Leitura usada no relatório</td></tr><tr><td>Custo por visita · mídia paga nos dois anos</td><td>R$ 0,43</td><td>R$ 0,78</td><td>R$ 0,35</td><td>+81,0%</td><td>Leitura usada no relatório · ver correção de base na §7</td></tr><tr><td>Custo por pedido · base investimento total</td><td>R$ 46,86</td><td>R$ 47,21</td><td>R$ 0,34</td><td>+0,7%</td><td>Leitura alternativa · bases diferentes, ver §7</td></tr><tr><td>Retorno sobre a receita captada · base total</td><td>5,39x</td><td>4,38x</td><td>-1,02x</td><td>-18,9%</td><td>Leitura alternativa · bases diferentes</td></tr><tr><td>Custo por visita · base total</td><td>R$ 0,43</td><td>R$ 0,82</td><td>R$ 0,39</td><td>+90,0%</td><td>Leitura alternativa · bases diferentes</td></tr><tr><td>Retorno sobre o faturado · mídia paga nos dois anos</td><td>4,48x</td><td>4,57x</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos · ver §4</span></td></tr><tr class="grupo"><td colspan="6">Plataformas · réguas diferentes, nunca somadas</td></tr><tr><td>Meta · investimento</td><td>R$ 27.756,20</td><td>R$ 42.002,63</td><td>R$ 14.246,43</td><td>+51,3%</td><td>Inclui o impulsionamento</td></tr><tr><td>Meta · compras atribuídas pela plataforma</td><td>1.122</td><td>1.708</td><td>586</td><td>+52,2%</td><td>Atribuídas pela plataforma · acima dos pedidos reais nos dois anos</td></tr><tr><td>Google · investimento</td><td>R$ 15.231,92</td><td>R$ 21.773,24</td><td>R$ 6.541,32</td><td>+42,9%</td><td>Verba do Google no mês</td></tr><tr><td>Google · custo por clique</td><td>R$ 0,46</td><td>R$ 1,02</td><td>R$ 0,57</td><td>+123,6%</td><td>Mais que dobrou</td></tr><tr><td>Google · compras atribuídas pela plataforma</td><td>302,69</td><td>524,11</td><td>221,42</td><td>+73,2%</td><td>Atribuídas pela plataforma, em fração de conversão · só a ação de compra é comparável</td></tr><tr><td>Google · total de conversões</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td>1 ação em 2025 contra 3 ações em 2026: não comparável</td></tr></tbody></table></div>
+estão arredondadas, pode dar uma diferença de alguns décimos, maior nos indicadores de centavos como
+o investimento de mídia por sessão do site e o custo por clique.</p>
+<div class="tabela-caixa"><table><thead><tr><th>Métrica</th><th>nov/2025</th><th>nov/2026</th><th>Variação</th><th>Variação %</th><th>Leitura</th></tr></thead><tbody><tr class="grupo"><td colspan="6">Receita</td></tr><tr><td>Receita captada</td><td>R$ 215.883,79</td><td>R$ 279.098,40</td><td>R$ 63.214,61</td><td>+29,3%</td><td>Captou mais</td></tr><tr><td>Receita faturada</td><td>R$ 179.184,76</td><td>R$ 277.727,80</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos</span></td></tr><tr><td>Receita cancelada</td><td>R$ 36.699,03</td><td>R$ 1.370,60</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos</span></td></tr><tr><td>Aprovação de pagamento</td><td>83,00%</td><td>99,51%</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos</span></td></tr><tr class="grupo"><td colspan="6">Pedidos e ticket</td></tr><tr><td>Pedidos captados</td><td>854</td><td>1.351</td><td>497</td><td>+58,2%</td><td>497 pedidos a mais</td></tr><tr><td>Pedidos faturados</td><td><span class="nd">N/D</span></td><td>1.349</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não informa pedidos faturados</td></tr><tr><td>Ticket médio</td><td>R$ 252,79</td><td>R$ 206,59</td><td>-R$ 46,20</td><td>-18,3%</td><td>Cada pedido valeu menos</td></tr><tr class="grupo"><td colspan="6">Tráfego e conversão</td></tr><tr><td>Visitas (total)</td><td>93.134</td><td>78.107</td><td>-15.027</td><td>-16,1%</td><td>Ver a base ajustada abaixo</td></tr><tr><td>Visitas (base ajustada)</td><td>58.319</td><td>78.107</td><td>19.788</td><td>+33,9%</td><td>Cenário sem o canal pago que quase não registrou compra no Google Analytics · derivado</td></tr><tr><td>Taxa de conversão</td><td>0,92%</td><td>1,73%</td><td>+0,81 p.p.</td><td><span class="nd">não se aplica</span></td><td>Variação em pontos percentuais</td></tr><tr><td>Conversão (base ajustada)</td><td>1,46%</td><td>1,73%</td><td>+0,27 p.p.</td><td><span class="nd">não se aplica</span></td><td>Cenário derivado · ver a seção de tráfego e conversão</td></tr><tr><td>Visitas de mídia</td><td><span class="nd">N/D</span></td><td>59.865</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não traz este corte</td></tr><tr><td>Visitas orgânicas</td><td><span class="nd">N/D</span></td><td>18.242</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não traz este corte</td></tr><tr class="grupo"><td colspan="6">Investimento e eficiência</td></tr><tr><td>Investimento em mídia paga</td><td>R$ 40.019,60</td><td>R$ 60.746,57</td><td>R$ 20.726,97</td><td>+51,8%</td><td>Mais da metade a mais</td></tr><tr><td>Impulsionamento</td><td><span class="nd">N/D</span></td><td>R$ 3.027,62</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 não traz esta linha</td></tr><tr><td>Investimento total</td><td><span class="nd">N/D</span></td><td>R$ 63.774,19</td><td><span class="nd">N/D</span></td><td><span class="nd">N/D</span></td><td>2025 só declara investimento de mídia</td></tr><tr><td>Investimento de mídia por pedido captado · mídia paga nos dois anos</td><td>R$ 46,86</td><td>R$ 44,96</td><td>-R$ 1,90</td><td>-4,0%</td><td>Leitura usada no relatório · mídia paga ÷ pedidos captados</td></tr><tr><td>Receita captada por R$ 1 investido em mídia · mídia paga nos dois anos</td><td>R$ 5,39</td><td>R$ 4,59</td><td>-R$ 0,80</td><td>-14,8%</td><td>Leitura usada no relatório · receita captada ÷ mídia paga</td></tr><tr><td>Investimento de mídia por sessão do site · mídia paga nos dois anos</td><td>R$ 0,43</td><td>R$ 0,78</td><td>R$ 0,35</td><td>+81,0%</td><td>Leitura usada no relatório · mídia paga ÷ sessões totais · correção de base na seção de tráfego e conversão</td></tr><tr><td>Investimento de mídia por pedido captado · base investimento total</td><td>R$ 46,86</td><td>R$ 47,21</td><td>R$ 0,34</td><td>+0,7%</td><td>Leitura alternativa · bases diferentes · é o que a planilha chama de CPA (investimento total ÷ pedidos captados)</td></tr><tr><td>Receita captada por R$ 1 investido em mídia · base total</td><td>R$ 5,39</td><td>R$ 4,38</td><td>-R$ 1,02</td><td>-18,9%</td><td>Leitura alternativa · bases diferentes · é o que a planilha chama de ROAS (receita captada ÷ investimento total)</td></tr><tr><td>Investimento de mídia por sessão do site · base total</td><td>R$ 0,43</td><td>R$ 0,82</td><td>R$ 0,39</td><td>+90,0%</td><td>Leitura alternativa · bases diferentes · é o que a planilha chama de CPS (investimento total ÷ sessões totais)</td></tr><tr><td>Receita faturada por R$ 1 investido em mídia · mídia paga nos dois anos</td><td>R$ 4,48</td><td>R$ 4,57</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd">A régua mudou entre os dois anos</span></td></tr><tr class="grupo"><td colspan="6">Plataformas · réguas diferentes, nunca somadas</td></tr><tr><td>Meta · investimento</td><td>R$ 27.756,20</td><td>R$ 42.002,63</td><td>R$ 14.246,43</td><td>+51,3%</td><td>Inclui o impulsionamento</td></tr><tr><td>Meta · compras atribuídas pela plataforma</td><td>1.122</td><td>1.708</td><td>586</td><td>+52,2%</td><td>Atribuídas pela plataforma · acima dos pedidos captados nos dois anos</td></tr><tr><td>Google · investimento</td><td>R$ 15.231,92</td><td>R$ 21.773,24</td><td>R$ 6.541,32</td><td>+42,9%</td><td>Verba do Google no mês</td></tr><tr><td>Google · custo por clique</td><td>R$ 0,46</td><td>R$ 1,02</td><td>R$ 0,57</td><td>+123,6%</td><td>Mais que dobrou</td></tr><tr><td>Google · compras atribuídas pela plataforma</td><td>302,69</td><td>524,11</td><td>221,42</td><td>+73,2%</td><td>Atribuídas pela plataforma, em fração de conversão · só a ação de compra é comparável</td></tr><tr><td>Google · total de conversões</td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td><span class="nd" data-incomparavel="regua-mudou">não comparável</span></td><td>1 ação em 2025 contra 3 ações em 2026: não comparável</td></tr></tbody></table></div>
 <h3 style="margin-top:30px">Conferências de consistência</h3>
 <div class="tabela-caixa"><table><thead><tr><th>Conferência</th><th>Quadro comercial</th><th>Plataformas / site</th><th>Resultado</th></tr></thead><tbody><tr><td>Visitas · nov/2025</td><td>93.134</td><td>93.134</td><td>fecham exatamente</td></tr><tr><td>Visitas · nov/2026</td><td>78.107</td><td>78.878</td><td>diferem 771 visitas (0,99%)</td></tr><tr><td>Investimento · nov/2026<br><small>investimento total × Meta + Google</small></td><td>R$ 63.774,19</td><td>R$ 63.775,87</td><td>diferem R$ 1,68 (0,003% do total): nada que mude a leitura</td></tr><tr><td>Investimento · nov/2025<br><small>investimento de mídia × Meta + Google</small></td><td>R$ 40.019,60</td><td>R$ 42.988,12</td><td><strong>não fecham</strong>: diferença de R$ 2.968,52</td></tr></tbody></table></div>
 <p class="nota">Visitas são medidas pelos dois lados; investimento é declarado no quadro e cobrado pelas
